@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A International | Premium Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --royal-purple: #4B0082;
+            --royal-purple-light: #6a0dad;
+            --emerald-green: #10b981;
+            --emerald-dark: #059669;
+            --pure-white: #ffffff;
+            --text-main: #1f2937;
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa; /* Light background to see the glass effect */
+            height: 200vh; /* Scroll space to test the navbar animation */
+        }
+
+        /* --- NAVIGATION BAR --- */
+        .navbar {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1200px;
+            z-index: 2000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px) saturate(160%);
+            -webkit-backdrop-filter: blur(15px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            padding: 0.7rem 1.5rem;
+            transition: var(--transition);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Navbar Shrunk State on Scroll */
+        .navbar.scrolled {
+            top: 0;
+            width: 100%;
+            max-width: 100%;
+            border-radius: 0;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(75, 0, 130, 0.08);
+            padding: 0.6rem 2rem;
+        }
+
+        /* Logo Styling */
+        .logo-brand {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-box {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--royal-purple), var(--royal-purple-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            border-radius: 10px;
+            font-size: 1rem;
+            transform: rotate(-5deg);
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(75, 0, 130, 0.2);
+        }
+
+        .logo-brand:hover .logo-box {
+            transform: rotate(0deg) scale(1.1);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-logo-text {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            line-height: 1;
+        }
+
+        .sub-logo-text {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--emerald-green);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* Desktop Menu */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 10px 15px;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .nav-item:hover {
+            color: var(--royal-purple);
+            background: rgba(75, 0, 130, 0.05);
+        }
+
+        /* Special Apply Now Button */
+        .apply-btn {
+            background: linear-gradient(135deg, var(--emerald-green), var(--emerald-dark));
+            color: white !important;
+            padding: 12px 25px;
+            margin-left: 10px;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-green));
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            background: rgba(75, 0, 130, 0.05);
+            border-radius: 10px;
+            border: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bar {
+            width: 20px;
+            height: 2px;
+            background: var(--royal-purple);
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Mobile Overlay */
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--pure-white);
+            z-index: 2500;
+            padding: 100px 40px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .mobile-overlay.active {
+            right: 0;
+        }
+
+        .mobile-link {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* RESPONSIVE LOGIC */
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+            .menu-toggle { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" id="mainNav">
+        <a href="#" class="logo-brand">
+            <div class="logo-box">JA</div>
+            <div class="logo-text">
+                <span class="main-logo-text">J.A INTERNATIONAL</span>
+                <span class="sub-logo-text">Elite Travel Services</span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="visa.html" class="nav-item">Visas</a>
+            <a href="umrah.html" class="nav-item">Umrah</a>
+            <a href="flights.html" class="nav-item">Flights</a>
+            <a href="group tours.html" class="nav-item">Tours</a>
+            <a href="services.html" class="nav-item">Services</a>
+            <a href="about us.html" class="nav-item apply-btn">Apply Now</a>
+        </div>
+
+        <button class="menu-toggle" id="menuBtn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="visa.html" class="mobile-link">Visas</a>
+        <a href="umrah.html" class="mobile-link">Umrah</a>
+        <a href="flights.html" class="mobile-link">Flights</a>
+        <a href="appointment booking.htmls" class="mobile-link">Appointments</a>
+        <a href="file prepration.html" class="mobile-link">File Prep</a>
+        <a href="about us.html" class="mobile-link" style="color: var(--emerald-green);">Apply Now</a>
+    </div>
+
+    <script>
+        const nav = document.getElementById('mainNav');
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const bars = document.querySelectorAll('.bar');
+
+        // Scroll Effect: Shrink Navbar
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            
+            // Hamburger Animation
+            if (mobileMenu.classList.contains('active')) {
+                bars[0].style.transform = "translateY(7px) rotate(45deg)";
+                bars[1].style.opacity = "0";
+                bars[2].style.transform = "translateY(-7px) rotate(-45deg)";
+                menuBtn.style.background = "rgba(255, 0, 0, 0.05)";
+            } else {
+                bars[0].style.transform = "none";
+                bars[1].style.opacity = "1";
+                bars[2].style.transform = "none";
+                menuBtn.style.background = "rgba(75, 0, 130, 0.05)";
+            }
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Flight Desk | J.A INTERNATIONAL TRAVEL & TOURS</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Outfit:wght@900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <style>
+        :root { --p: #6D28D9; --g: #22C55E; --w: #FFFFFF; --s: #F8FAFC; --t: #1E293B; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--w); color: var(--t); line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* --- HERO SECTION --- */
+        .f-hero { padding: 120px 0 80px; text-align: center; background: radial-gradient(circle at top, #f3f0ff, transparent); }
+        .f-hero h1 { font-family: 'Outfit'; font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--p); line-height: 1; }
+        .f-hero p { margin-top: 20px; font-size: 1.1rem; opacity: 0.7; }
+
+        /* --- SMART INQUIRY ENGINE --- */
+        .engine-box { 
+            background: var(--w); padding: 40px; border-radius: 40px; border: 1px solid #eee;
+            box-shadow: 0 30px 60px rgba(109, 40, 217, 0.1); margin-top: -50px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;
+        }
+        .input-group { position: relative; }
+        .input-group label { display: block; font-weight: 800; font-size: 0.75rem; color: var(--p); margin-bottom: 8px; text-transform: uppercase; }
+        .input-group input, .input-group select { width: 100%; padding: 15px 15px 15px 45px; border-radius: 15px; border: 2px solid var(--s); background: var(--s); outline: none; font-weight: 600; }
+        .input-group i { position: absolute; left: 15px; top: 38px; color: var(--p); }
+
+        .search-btn { background: var(--p); color: white; border: none; padding: 18px; border-radius: 15px; font-weight: 900; cursor: pointer; transition: 0.3s; margin-top: 25px; font-size: 1rem; }
+        .search-btn:hover { background: var(--g); transform: translateY(-3px); }
+
+        /* --- WHY CHOOSE US (PRO-BUSINESS) --- */
+        .why-us { padding: 100px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .feature-card { padding: 40px; border-radius: 30px; background: var(--s); transition: 0.3s; }
+        .feature-card:hover { background: var(--w); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .feature-card i { color: var(--g); margin-bottom: 20px; }
+
+        /* --- TESTIMONIALS (REVIEWS) --- */
+        .reviews { background: var(--p); color: white; padding: 100px 0; border-radius: 60px; margin: 0 20px; text-align: center; }
+        .review-slider { display: flex; overflow: hidden; padding: 40px 0; }
+        .review-item { min-width: 100%; padding: 0 40px; }
+        .review-item p { font-size: 1.5rem; font-style: italic; font-weight: 600; }
+        .stars { color: #FFD700; margin-bottom: 15px; }
+
+        /* --- TRAVEL TIPS (AUTHORITY BUILDING) --- */
+        .tips { padding: 100px 0; }
+        .tip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .tip-item { display: flex; gap: 20px; align-items: flex-start; padding: 25px; border-bottom: 1px solid #eee; }
+        .tip-num { background: var(--g); color: white; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-weight: 900; flex-shrink: 0; }
+
+        @media (max-width: 768px) { .engine-box { grid-template-columns: 1fr; margin-top: -30px; border-radius: 30px; } .f-hero { padding: 80px 0; } }
+    </style>
+</head>
+<body>
+
+    <section class="f-hero">
+        <div class="container">
+            <h1>Expert <span style="color: var(--g);">Flight</span> Concierge</h1>
+            <p>Don't just book a seat. Secure the best corporate rates and priority boarding.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="engine-box">
+            <div class="input-group">
+                <label>Origin</label>
+                <i data-lucide="map-pin"></i>
+                <input type="text" id="from" placeholder="From (e.g. LHE)">
+            </div>
+            <div class="input-group">
+                <label>Destination</label>
+                <i data-lucide="plane"></i>
+                <input type="text" id="to" placeholder="To (e.g. London)">
+            </div>
+            <div class="input-group">
+                <label>Departure</label>
+                <i data-lucide="calendar"></i>
+                <input type="date" id="date">
+            </div>
+            <div class="input-group">
+                <label>Class</label>
+                <i data-lucide="users"></i>
+                <select id="class">
+                    <option>Economy</option>
+                    <option>Business</option>
+                    <option>First Class</option>
+                </select>
+            </div>
+            <button class="search-btn" onclick="sendFlightInquiry()">GET LIVE FARES</button>
+        </div>
+
+        <section class="why-us">
+            <div class="feature-card">
+                <i data-lucide="shield-check" size="40"></i>
+                <h3>Verified Agency</h3>
+                <p>IATA recognized and government licensed for secure transactions.</p>
+            </div>
+            <div class="feature-card">
+                <i data-lucide="headphones" size="40"></i>
+                <h3>24/7 Support</h3>
+                <p>Human assistance at every airport. No bots, only experts.</p>
+            </div>
+            <div class="feature-card">
+                <i data-lucide="zap" size="40"></i>
+                <h3>Instant Hold</h3>
+                <p>Hold your seat for 24 hours while you finalize your plans.</p>
+            </div>
+        </section>
+    </div>
+
+    <section class="reviews">
+        <div class="container">
+            <h2 style="font-family:'Outfit'; font-size: 2.5rem;">Satisfied Voyagers</h2>
+            <div class="review-slider">
+                <div class="review-item">
+                    <div class="stars">★★★★★</div>
+                    <p>"Found a business class ticket to NYC at half the online price. J.A International is a gem!"</p>
+                    <h4 style="margin-top:20px; opacity: 0.8;">- Ahmad Hassan, Gujrat</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container tips">
+        <h2 style="font-family:'Outfit'; font-size: 2.5rem; text-align: center; margin-bottom: 50px;">Travel <span style="color:var(--p)">Pro-Tips</span></h2>
+        <div class="tip-grid">
+            <div class="tip-item">
+                <div class="tip-num">1</div>
+                <div>
+                    <h4>Book Mid-Week</h4>
+                    <p>Tuesday and Wednesday flights are usually 15% cheaper than weekends.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">2</div>
+                <div>
+                    <h4>Clear Your Cookies</h4>
+                    <p>Websites track your searches to increase prices. Our desk bypasses this.</p>
+                </div>
+            </div>
+            <div class="tip-item">
+                <div class="tip-num">3</div>
+                <div>
+                    <h4>Direct vs Connecting</h4>
+                    <p>Connecting flights via Istanbul or Doha can save you up to PKR 40,000.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 50px 0; text-align:center; opacity: 0.5; font-size: 0.8rem;">
+        © 2025 J.A INTERNATIONAL TRAVELS & TOURS Desgined By Mr Pro.
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function sendFlightInquiry() {
+            const from = document.getElementById('from').value;
+            const to = document.getElementById('to').value;
+            const date = document.getElementById('date').value;
+            const fClass = document.getElementById('class').value;
+
+            if(!from || !to) { alert("Please fill details"); return; }
+
+            const text = `*New Flight Inquiry: J.A INTL*%0A*From:* ${from}%0A*To:* ${to}%0A*Date:* ${date}%0A*Class:* ${fClass}%0A%0APlease send me the cheapest and best options available.`;
+            window.open(`https://wa.me/923009878600?text=${text}`);
+        }
+    </script>
+</body>
+</html>

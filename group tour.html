@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Expeditions | J.A International</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { 
+            --purple: #4B0082; 
+            --green: #10b981; 
+            --brand: #064E3B; 
+            --gold: #C5A059; 
+            --dark: #111827; 
+            --soft: #F8FAFC;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--soft); color: #1e293b; font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; line-height: 1.6; }
+
+        /* --- NAVIGATION --- */
+        .luxury-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 12px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-square {
+            background: var(--purple);
+            color: white;
+            font-weight: 800;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transform: rotate(-3deg);
+            box-shadow: 3px 3px 0px var(--green);
+        }
+
+        .logo-text { display: flex; flex-direction: column; }
+        .brand-name { font-weight: 800; color: var(--purple); font-size: 1.1rem; line-height: 1; }
+        .brand-tag { font-size: 0.6rem; letter-spacing: 2px; color: #666; font-weight: 700; margin-top: 4px; }
+
+        .nav-menu { display: flex; align-items: center; gap: 10px; }
+        .link-item {
+            text-decoration: none;
+            color: #444;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            transition: 0.3s;
+        }
+        .link-item:hover { color: var(--purple); }
+
+        .apply-now-btn {
+            background: var(--purple);
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(75, 0, 130, 0.2);
+        }
+
+        .burger { display: none; background: none; border: none; cursor: pointer; }
+        .burger span { display: block; width: 25px; height: 3px; background: var(--purple); margin: 5px; border-radius: 3px; }
+
+        /* --- HERO --- */
+        .hero { 
+            height: 60vh; 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), 
+                        url('https://images.pexels.com/photos/459403/pexels-photo-459403.jpeg?auto=compress&cs=tinysrgb&w=1200'); 
+            background-size: cover; 
+            background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+        }
+        .hero h1 { font-family: 'Outfit'; font-size: clamp(2.5rem, 8vw, 4.5rem); line-height: 1.1; margin-bottom: 10px; }
+        .hero p { color: var(--gold); font-weight: 800; letter-spacing: 3px; font-size: 0.9rem; }
+
+        /* --- REVIEWS --- */
+        .reviews-box { background: white; padding: 30px 0; border-bottom: 1px solid #eee; }
+        .reviews-scroll { display: flex; gap: 20px; overflow-x: auto; padding: 10px 20px; scrollbar-width: none; }
+        .reviews-scroll::-webkit-scrollbar { display: none; }
+        .rev-card { background: var(--soft); padding: 20px; border-radius: 20px; min-width: 280px; border: 1px solid #eee; }
+        .rev-user { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+        .rev-user img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--green); }
+
+        /* --- GRID --- */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; margin-top: -60px; padding-bottom: 80px; }
+        
+        .card { 
+            background: white; border-radius: 24px; overflow: hidden; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid #f1f5f9; display: flex; flex-direction: column;
+        }
+        .card:hover { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        
+        .card-img { height: 200px; position: relative; overflow: hidden; }
+        .card-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .card:hover .card-img img { transform: scale(1.1); }
+        
+        .tag-country { position: absolute; top: 15px; left: 15px; background: white; padding: 5px 12px; border-radius: 50px; font-weight: 800; font-size: 0.65rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1); z-index: 2; }
+
+        .card-content { padding: 24px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .card-content h3 { font-family: 'Outfit'; font-size: 1.4rem; color: var(--dark); margin-bottom: 8px; }
+        .card-content p { font-size: 0.85rem; color: #64748b; margin-bottom: 20px; }
+        
+        .wa-btn { 
+            width: 100%; padding: 14px; background: var(--dark); color: white; border: none; 
+            border-radius: 14px; font-weight: 800; cursor: pointer; transition: 0.3s;
+            display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.9rem;
+        }
+        .wa-btn:hover { background: var(--green); transform: scale(1.02); }
+
+        /* --- FOOTER --- */
+        .footer { background: var(--dark); color: white; padding: 60px 0 30px; border-radius: 40px 40px 0 0; margin-top: 50px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer h4 { color: var(--gold); margin-bottom: 15px; font-size: 1.2rem; }
+        .footer p { font-size: 0.9rem; opacity: 0.7; line-height: 1.8; }
+
+        /* --- MOBILE MENU --- */
+        @media (max-width: 992px) {
+            .burger { display: block; }
+            .nav-menu {
+                display: none; flex-direction: column; position: absolute; top: 100%; left: 0; 
+                width: 100%; background: white; padding: 20px; border-top: 1px solid #eee;
+            }
+            .nav-menu.active { display: flex; }
+            .link-item { width: 100%; padding: 12px 0; border-bottom: 1px solid #f8f8f8; }
+            .hero { height: 45vh; }
+            .grid { margin-top: -30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="luxury-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-square">JA</div>
+                <div class="logo-text">
+                    <span class="brand-name">J.A <span style="color:var(--green)">INTERNATIONAL</span></span>
+                    <span class="brand-tag">PREMIER TRAVEL</span>
+                </div>
+            </a>
+
+            <div class="nav-menu">
+                <a href="index.html" class="link-item">Home</a>
+                <a href="visa.html" class="link-item">Visas</a>
+                <a href="umrah.html" class="link-item">Umrah</a>
+                <a href="flights.html" class="link-item">Flights</a>
+                <a href="about us.html" class="apply-now-btn">Apply Now</a>
+            </div>
+
+            <button class="burger" onclick="document.querySelector('.nav-menu').classList.toggle('active')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Global Group Tours</h1>
+            <p>15+ COUNTRIES | FIXED DEPARTURES</p>
+        </div>
+    </section>
+
+    <div class="reviews-box">
+        <div class="reviews-scroll">
+            <div class="rev-card">
+                <div class="rev-user">
+                    <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="User">
+                    <div><h4 style="font-size:0.85rem">Ali Raza (Gujrat)</h4><small>⭐⭐⭐⭐⭐</small></div>
+                </div>
+                <p style="font-size:0.8rem">"Baku tour was amazing with J.A International. Highly recommended!"</p>
+            </div>
+            <div class="rev-card">
+                <div class="rev-user">
+                    <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="User">
+                    <div><h4 style="font-size:0.85rem">Kamran (Dinga)</h4><small>⭐⭐⭐⭐⭐</small></div>
+                </div>
+                <p style="font-size:0.8rem">"Best services and very professional group leads. Srilanka trip was great."</p>
+            </div>
+             <div class="rev-card">
+                <div class="rev-user">
+                    <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="User">
+                    <div><h4 style="font-size:0.85rem">Zahid (Kharian)</h4><small>⭐⭐⭐⭐⭐</small></div>
+                </div>
+                <p style="font-size:0.8rem">"Uzbekistan history tour was educational and luxury. Thanks J.A!"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/15104443/pexels-photo-15104443.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Uzbekistan">
+                    <div class="tag-country">🇺🇿 UZBEKISTAN</div>
+                </div>
+                <div class="card-content">
+                    <h3>Samarkand Heritage</h3>
+                    <p>The heart of Silk Road. Blue tiles and ancient wonders.</p>
+                    <button class="wa-btn" onclick="askWA('Uzbekistan')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/11094396/pexels-photo-11094396.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Baku">
+                    <div class="tag-country">🇦🇿 AZERBAIJAN</div>
+                </div>
+                <div class="card-content">
+                    <h3>Baku & Gabala</h3>
+                    <p>Experience the modern fire and ancient spirit of Baku.</p>
+                    <button class="wa-btn" onclick="askWA('Baku')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sri Lanka">
+                    <div class="tag-country">🇱🇰 SRI LANKA</div>
+                </div>
+                <div class="card-content">
+                    <h3>Island Bliss</h3>
+                    <p>Lush green tea gardens and beautiful ocean waves.</p>
+                    <button class="wa-btn" onclick="askWA('Sri Lanka')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/2048548/pexels-photo-2048548.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Turkey">
+                    <div class="tag-country">🇹🇷 TURKEY</div>
+                </div>
+                <div class="card-content">
+                    <h3>Ottoman Dreams</h3>
+                    <p>Istanbul, Cappadocia balloons, and luxury vibes.</p>
+                    <button class="wa-btn" onclick="askWA('Turkey')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/2034373/pexels-photo-2034373.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vietnam">
+                    <div class="tag-country">🇻🇳 VIETNAM</div>
+                </div>
+                <div class="card-content">
+                    <h3>Halong Cruise</h3>
+                    <p>Sail through emerald waters and limestone islands.</p>
+                    <button class="wa-btn" onclick="askWA('Vietnam')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="https://images.pexels.com/photos/450441/pexels-photo-450441.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Malaysia">
+                    <div class="tag-country">🇲🇾 MALAYSIA</div>
+                </div>
+                <div class="card-content">
+                    <h3>Kuala Lumpur</h3>
+                    <p>Twin towers and Genting Highlands family adventure.</p>
+                    <button class="wa-btn" onclick="askWA('Malaysia')"><i data-lucide="message-circle"></i> INQUIRE</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>J.A INTERNATIONAL</h4>
+                <p>Licensed travel agency specializing in Group Tours and Umrah from Pakistan. We build solid travel histories.</p>
+            </div>
+            <div>
+                <h4>Contact Details</h4>
+                <p>📍 Dinga, Gujrat, Pakistan<br>📞 WhatsApp: 0300 9878600</p>
+                <br>
+                <p style="font-size: 0.7rem; opacity: 0.5;">© 2025 J.A International | Built for Excellence | Developed By Mr Pro.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function askWA(name) {
+            const url = `https://wa.me/923009878600?text=*J.A INTERNATIONAL*%0AInquiry for ${name} Group Tour. Please share details.`;
+            window.open(url);
+        }
+    </script>
+</body>
+</html>

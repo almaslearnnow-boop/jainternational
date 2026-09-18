@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <nav class="luxury-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <div class="logo-square">JA</div>
+            <div class="logo-text">
+                <span class="brand-name">J.A <span class="green-text">INTERNATIONAL</span></span>
+                <span class="brand-tag">PREMIER TRAVEL</span>
+            </div>
+        </a>
+
+        <div class="nav-menu">
+            <a href="index.html" class="link-item">Home</a>
+            <a href="visa.html" class="link-item">Visas</a>
+            <a href="umrah.html" class="link-item">Umrah</a>
+            <a href="flights.html" class="link-item">Flights</a>
+            <a href="services.html" class="link-item">Services</a>
+            <a href="about us.html" class="apply-now-btn">Apply Now</a>
+            <a href="group tour.html" class="link-item">Tours</a>
+            <a href="file prepration.html" class="link-item">File Prep</a>
+            <a href="appointment booking.html" class="link-item">Appointments</a>
+
+        </div>
+
+        <button class="burger" onclick="document.querySelector('.nav-menu').classList.toggle('active')">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <style>
+        :root {
+            --purple: #4B0082; /* Royal Purple */
+            --green: #10b981;  /* Emerald Green */
+            --white: #ffffff;
+            --font: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        .luxury-nav {
+            background: var(--white);
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            font-family: var(--font);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        /* LOGO DESIGN */
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-square {
+            background: var(--purple);
+            color: white;
+            font-weight: 800;
+            padding: 10px;
+            border-radius: 8px;
+            transform: rotate(-3deg);
+            box-shadow: 3px 3px 0px var(--green);
+        }
+
+        .logo-text { display: flex; flex-direction: column; }
+        .brand-name { font-weight: 800; color: var(--purple); font-size: 1.2rem; }
+        .green-text { color: var(--green); }
+        .brand-tag { font-size: 0.6rem; letter-spacing: 2px; color: #666; font-weight: 600; }
+
+        /* MENU ITEMS */
+        .nav-menu { display: flex; align-items: center; gap: 15px; }
+
+        .link-item {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 8px 12px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .link-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--green);
+            transition: 0.3s;
+            transform: translateX(-50%);
+        }
+
+        .link-item:hover { color: var(--purple); }
+        .link-item:hover::after { width: 80%; }
+
+        /* EXTRAORDINARY BUTTON */
+        .apply-now-btn {
+            background: var(--purple);
+            color: white !important;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(75, 0, 130, 0.3);
+        }
+
+        .apply-now-btn:hover {
+            background: var(--green);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        .burger { display: none; background: none; border: none; cursor: pointer; }
+        .burger span { display: block; width: 25px; height: 3px; background: var(--purple); margin: 5px; border-radius: 3px; }
+
+        @media (max-width: 992px) {
+            .burger { display: block; }
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-menu.active { display: flex; }
+            .link-item { width: 100%; border-bottom: 1px solid #eee; padding: 15px 0; }
+        }
+    </style>
+</nav>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embassy Appointments | J.A International</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Outfit:wght@900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { 
+            --brand: #064E3B; 
+            --gold: #C5A059; 
+            --dark: #0F172A; 
+            --bg: #F1F5F9;
+            --purple: #4B0082;
+            --green: #10b981;
+            --white: #ffffff;
+            --font: 'Segoe UI', Roboto, sans-serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: var(--dark); padding-bottom: 50px; }
+
+        /* NAV STYLES */
+        .luxury-nav {
+            background: var(--white);
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+            font-family: var(--font);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-logo {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--dark);
+        }
+
+        .logo-square {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--purple), var(--green));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(75, 0, 130, 0.2);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-name {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--dark);
+        }
+
+        .green-text { color: var(--green) !important; }
+
+        .brand-tag {
+            font-size: 0.7rem;
+            color: var(--purple);
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .link-item {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.9rem;
+            position: relative;
+            padding: 8px 0;
+            transition: 0.3s;
+        }
+
+        .link-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--green);
+            transition: 0.3s;
+            transform: translateX(-50%);
+        }
+
+        .link-item:hover { color: var(--purple); }
+        .link-item:hover::after { width: 80%; }
+
+        /* EXTRAORDINARY BUTTON */
+        .apply-now-btn {
+            background: var(--purple);
+            color: white !important;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(75, 0, 130, 0.3);
+        }
+
+        .apply-now-btn:hover {
+            background: var(--green);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        .burger { display: none; background: none; border: none; cursor: pointer; }
+        .burger span { display: block; width: 25px; height: 3px; background: var(--purple); margin: 5px; border-radius: 3px; }
+
+        @media (max-width: 992px) {
+            .burger { display: block; }
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-menu.active { display: flex; }
+            .link-item { width: 100%; border-bottom: 1px solid #eee; padding: 15px 0; }
+        }
+
+        /* --- HEADER --- */
+        .header { 
+            background: var(--brand); padding: 60px 20px; text-align: center; color: white;
+            border-radius: 0 0 50px 50px; margin-bottom: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .header h1 { font-family: 'Outfit'; font-size: 2.5rem; }
+        .header p { color: var(--gold); font-weight: 700; letter-spacing: 1px; margin-top: 10px; }
+
+        /* --- APPOINTMENT MATRIX --- */
+        .matrix-container { 
+            max-width: 1400px; margin: 0 auto; padding: 0 20px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;
+        }
+
+        .appointment-column { 
+            background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px);
+            border: 1px solid white; border-radius: 30px; padding: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03); transition: 0.3s;
+        }
+        .appointment-column:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,0.08); }
+
+        .col-header { 
+            display: flex; align-items: center; gap: 12px; margin-bottom: 25px; 
+            padding-bottom: 15px; border-bottom: 2px solid #e2e8f0;
+        }
+        .col-header i { color: var(--brand); background: #ECFDF5; padding: 10px; border-radius: 12px; }
+        .col-header h2 { font-family: 'Outfit'; font-size: 1.4rem; color: var(--brand); }
+
+        /* --- COUNTRY BOXES --- */
+        .country-list { display: flex; flex-direction: column; gap: 12px; }
+        .country-item { 
+            background: white; padding: 15px; border-radius: 18px; 
+            display: flex; align-items: center; justify-content: space-between;
+            text-decoration: none; color: inherit; font-weight: 700; font-size: 0.9rem;
+            border: 1px solid transparent; transition: 0.2s; cursor: pointer;
+        }
+        .country-item:hover { border-color: var(--gold); background: #FFFBEB; transform: scale(1.02); }
+        
+        .flag-info { display: flex; align-items: center; gap: 12px; }
+        .flag-info span { font-size: 1.5rem; }
+        .status-dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 8px #22c55e; }
+
+        /* --- FOOTER --- */
+        .footer { text-align: center; margin-top: 60px; padding: 40px 20px; opacity: 0.7; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <section class="header">
+        <h1>Embassy Appointments</h1>
+        <p>DIRECT BOOKING & CONSULTATION HUB</p>
+    </section>
+
+    <div class="matrix-container">
+        
+        <div class="appointment-column">
+            <div class="col-header">
+                <i data-lucide="graduation-cap"></i>
+                <h2>Study Visa</h2>
+            </div>
+            <div class="country-list">
+                <div class="country-item" onclick="bookWA('Italy', 'Study')">
+                    <div class="flag-info"><span>🇮🇹</span> Italy</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Germany', 'Study')">
+                    <div class="flag-info"><span>🇩🇪</span> Germany</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Hungary', 'Study')">
+                    <div class="flag-info"><span>🇭🇺</span> Hungary</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Poland', 'Study')">
+                    <div class="flag-info"><span>🇵🇱</span> Poland</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('USA', 'Study')">
+                    <div class="flag-info"><span>🇺🇸</span> USA (F1)</div> <div class="status-dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="appointment-column">
+            <div class="col-header">
+                <i data-lucide="plane"></i>
+                <h2>Visit / Tourist</h2>
+            </div>
+            <div class="country-list">
+                <div class="country-item" onclick="bookWA('Spain', 'Visit')">
+                    <div class="flag-info"><span>🇪🇸</span> Spain</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('France', 'Visit')">
+                    <div class="flag-info"><span>🇫🇷</span> France</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('UK', 'Visit')">
+                    <div class="flag-info"><span>🇬🇧</span> UK Standard</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Greece', 'Visit')">
+                    <div class="flag-info"><span>🇬🇷</span> Greece</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Portugal', 'Visit')">
+                    <div class="flag-info"><span>🇵🇹</span> Portugal</div> <div class="status-dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="appointment-column">
+            <div class="col-header">
+                <i data-lucide="briefcase"></i>
+                <h2>Work Permits</h2>
+            </div>
+            <div class="country-list">
+                <div class="country-item" onclick="bookWA('Italy', 'Work')">
+                    <div class="flag-info"><span>🇮🇹</span> Italy (Nulla Osta)</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Romania', 'Work')">
+                    <div class="flag-info"><span>🇷🇴</span> Romania</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Croatia', 'Work')">
+                    <div class="flag-info"><span>🇭🇷</span> Croatia</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Slovakia', 'Work')">
+                    <div class="flag-info"><span>🇸🇰</span> Slovakia</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Malta', 'Work')">
+                    <div class="flag-info"><span>🇲🇹</span> Malta</div> <div class="status-dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="appointment-column">
+            <div class="col-header">
+                <i data-lucide="users"></i>
+                <h2>Family Reunion</h2>
+            </div>
+            <div class="country-list">
+                <div class="country-item" onclick="bookWA('Italy', 'Family')">
+                    <div class="flag-info"><span>🇮🇹</span> Italy Family</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Germany', 'Family')">
+                    <div class="flag-info"><span>🇩🇪</span> Germany Reunion</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('UK', 'Family')">
+                    <div class="flag-info"><span>🇬🇧</span> UK Spouse</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Spain', 'Family')">
+                    <div class="flag-info"><span>🇪🇸</span> Spain Family</div> <div class="status-dot"></div>
+                </div>
+                <div class="country-item" onclick="bookWA('Belgium', 'Family')">
+                    <div class="flag-info"><span>🇧🇪</span> Belgium</div> <div class="status-dot"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>J.A INTERNATIONAL | Main Branch: Dinga, Gujrat, Pakistan</p>
+        <p style="margin-top:10px">Developed by Mr. Pro</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        function bookWA(country, type) {
+            const phoneNumber = "923009878600";
+            const message = `*APPOINTMENT INQUIRY - J.A INTERNATIONAL*%0A` +
+                            `------------------------------------------%0A` +
+                            `*Country:* ${country}%0A` +
+                            `*Category:* ${type} Appointment%0A%0A` +
+                            `Hi, I need assistance in booking a ${type} visa appointment for ${country}. Please guide me on the documents and available slots.`;
+            
+            window.open(`https://wa.me/${phoneNumber}?text=${message}`);
+        }
+    </script>
+</body>
+</html>

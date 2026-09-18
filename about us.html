@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A International | Premium Travel</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --royal-purple: #4B0082;
+            --royal-purple-light: #6a0dad;
+            --emerald-green: #10b981;
+            --emerald-dark: #059669;
+            --pure-white: #ffffff;
+            --text-main: #1f2937;
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa; /* Light background to see the glass effect */
+            height: 200vh; /* Scroll space to test the navbar animation */
+        }
+
+        /* --- NAVIGATION BAR --- */
+        .navbar {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1200px;
+            z-index: 2000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px) saturate(160%);
+            -webkit-backdrop-filter: blur(15px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            padding: 0.7rem 1.5rem;
+            transition: var(--transition);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Navbar Shrunk State on Scroll */
+        .navbar.scrolled {
+            top: 0;
+            width: 100%;
+            max-width: 100%;
+            border-radius: 0;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(75, 0, 130, 0.08);
+            padding: 0.6rem 2rem;
+        }
+
+        /* Logo Styling */
+        .logo-brand {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-box {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--royal-purple), var(--royal-purple-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            border-radius: 10px;
+            font-size: 1rem;
+            transform: rotate(-5deg);
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(75, 0, 130, 0.2);
+        }
+
+        .logo-brand:hover .logo-box {
+            transform: rotate(0deg) scale(1.1);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-logo-text {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            line-height: 1;
+        }
+
+        .sub-logo-text {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--emerald-green);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* Desktop Menu */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 10px 15px;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .nav-item:hover {
+            color: var(--royal-purple);
+            background: rgba(75, 0, 130, 0.05);
+        }
+
+        /* Special Apply Now Button */
+        .apply-btn {
+            background: linear-gradient(135deg, var(--emerald-green), var(--emerald-dark));
+            color: white !important;
+            padding: 12px 25px;
+            margin-left: 10px;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-green));
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            background: rgba(75, 0, 130, 0.05);
+            border-radius: 10px;
+            border: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bar {
+            width: 20px;
+            height: 2px;
+            background: var(--royal-purple);
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Mobile Overlay */
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--pure-white);
+            z-index: 2500;
+            padding: 100px 40px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .mobile-overlay.active {
+            right: 0;
+        }
+
+        .mobile-link {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* RESPONSIVE LOGIC */
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+            .menu-toggle { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" id="mainNav">
+        <a href="#" class="logo-brand">
+            <div class="logo-box">JA</div>
+            <div class="logo-text">
+                <span class="main-logo-text">J.A INTERNATIONAL</span>
+                <span class="sub-logo-text">Elite Travel Services</span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="visa.html" class="nav-item">Visas</a>
+            <a href="umrah.html" class="nav-item">Umrah</a>
+            <a href="flights.html" class="nav-item">Flights</a>
+            <a href="services.html" class="nav-item">Services</a>
+            <a href="about us.html" class="nav-item apply-btn">Apply Now</a>
+        </div>
+
+        <button class="menu-toggle" id="menuBtn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="visa.html" class="mobile-link">Visas</a>
+        <a href="umrah.html" class="mobile-link">Umrah</a>
+        <a href="flights.html" class="mobile-link">Flights</a>
+        <a href="appointment booking.html" class="mobile-link">Appointments</a>
+        <a href="group tour.html" class="mobile-link">Tours</a>
+        <a href="file prepration.html" class="mobile-link"> File prep</a>
+
+
+        <a href="file prepration.html" class="mobile-link">File Prep</a>
+        <a href="about us.html" class="mobile-link" style="color: var(--emerald-green);">About us</a>
+    </div>
+
+    <script>
+        const nav = document.getElementById('mainNav');
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const bars = document.querySelectorAll('.bar');
+
+        // Scroll Effect: Shrink Navbar
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            
+            // Hamburger Animation
+            if (mobileMenu.classList.contains('active')) {
+                bars[0].style.transform = "translateY(7px) rotate(45deg)";
+                bars[1].style.opacity = "0";
+                bars[2].style.transform = "translateY(-7px) rotate(-45deg)";
+                menuBtn.style.background = "rgba(255, 0, 0, 0.05)";
+            } else {
+                bars[0].style.transform = "none";
+                bars[1].style.opacity = "1";
+                bars[2].style.transform = "none";
+                menuBtn.style.background = "rgba(75, 0, 130, 0.05)";
+            }
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Our Leadership | J.A International Travel & Tours </title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Outfit:wght@900&family=Playfair+Display:italic,wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { --brand: #064E3B; --gold: #C5A059; --dark: #0F172A; --soft: #F8FAFC; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--soft); color: var(--dark); overflow-x: hidden; }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 25px; }
+
+        /* --- HERO SECTION --- */
+        .about-hero { 
+            background: var(--brand); padding: 100px 20px; text-align: center; color: white;
+            border-radius: 0 0 80px 80px; margin-bottom: 60px;
+        }
+        .about-hero h1 { font-family: 'Outfit'; font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 20px; }
+        .about-hero p { max-width: 700px; margin: 0 auto; opacity: 0.8; font-size: 1.1rem; line-height: 1.8; }
+
+        /* --- LEADERSHIP CARDS --- */
+        .leader-card { 
+            background: white; border-radius: 40px; padding: 50px; margin-bottom: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.03); border: 1px solid #f1f5f9;
+            display: flex; flex-direction: column; align-items: center; text-align: center;
+        }
+        .quote-icon { color: var(--gold); margin-bottom: 20px; opacity: 0.5; }
+        .quote-text { 
+            font-family: 'Playfair Display', serif; font-size: clamp(1.2rem, 4vw, 1.8rem); 
+            line-height: 1.5; color: var(--brand); margin-bottom: 30px; font-style: italic;
+        }
+        .leader-info h2 { font-family: 'Outfit'; font-size: 1.8rem; color: var(--dark); }
+        .leader-info span { color: var(--gold); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; }
+
+        /* --- AGENCY BIO --- */
+        .agency-bio { padding: 60px 0; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; margin: 40px 0; }
+        .bio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; }
+        .bio-content h3 { font-family: 'Outfit'; font-size: 2.2rem; color: var(--brand); margin-bottom: 20px; }
+        .bio-content p { font-size: 1rem; color: #64748b; line-height: 1.8; margin-bottom: 20px; }
+
+        /* --- DIGITAL WING (MR. PRO) --- */
+        .digital-wing { 
+            background: var(--dark); color: white; border-radius: 50px; padding: 60px;
+            text-align: center; position: relative; overflow: hidden;
+        }
+        .digital-wing::before { 
+            content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%); pointer-events: none;
+        }
+        .digital-wing h2 { font-family: 'Outfit'; font-size: 2.5rem; margin-bottom: 15px; }
+        .digital-wing .dev-tag { background: #3B82F6; padding: 6px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: 800; margin-bottom: 20px; display: inline-block; }
+        
+        .footer { text-align: center; padding: 50px 0; opacity: 0.6; font-size: 0.8rem; }
+
+        @media (max-width: 768px) { .leader-card { padding: 30px; } .digital-wing { padding: 40px 20px; } }
+    </style>
+</head>
+<body>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1>Our Story</h1>
+            <p>J.A International is more than a travel agency; it's a bridge to your global dreams. From our roots in Dhinga to world-class visa consultancy, we are built on trust and transparency.</p>
+        </div>
+    </section>
+
+
+        <div class="leader-card">
+            <i data-lucide="quote" class="quote-icon" size="48"></i>
+            <p class="quote-text">"Excellence in documentation is the heartbeat of J.A International. We ensure every file tells a story of success."</p>
+            <div class="leader-info">
+                <h2>Aish Gohar</h2>
+                <span>Chief Executive Officer</span>
+            </div>
+        </div>
+        <div class="container">
+        
+        <div class="leader-card">
+            <i data-lucide="quote" class="quote-icon" size="48"></i>
+            <p class="quote-text">"Our goal is not just to provide a visa, but to pave a path for a better future for every client who walks into our office."</p>
+            <div class="leader-info">
+                <span>Managing Director</span>
+            </div>
+        </div>
+
+        <section class="agency-bio">
+            <div class="bio-grid">
+                <div class="bio-content">
+                    <h3>Legacy of Trust</h3>
+                    <p>Based in the heart of Gujrat (Dinga), J.A International has established itself as a premier name in Travel, Immigration, and Business consultancy. We specialize in group tours, complex embassy file preparations, and corporate compliance.</p>
+                    <p>We believe that every passport is a responsibility. Our team meticulously handles each case, ensuring HEC/MOFA attestations and financial documentation are error-free.</p>
+                </div>
+                <div style="background: var(--brand); height: 300px; border-radius: 40px; display: flex; align-items: center; justify-content: center; color: var(--gold);">
+                    <i data-lucide="map-pin" size="100" style="opacity: 0.2;"></i>
+                </div>
+            </div>
+        </section>
+
+        <section class="digital-wing">
+            <span class="dev-tag">TECH POWERED BY MR. PRO</span>
+            <h2>Digital Evolution</h2>
+            <p style="opacity: 0.7; max-width: 600px; margin: 0 auto 30px; font-size: 0.95rem;">
+                Beyond travel, we lead the digital front. Our web infrastructure and branding assets are managed by <strong>Mr. Pro</strong>, ensuring J.A International remains at the cutting edge of technology.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 20px;">
+                <div style="text-align: center;"><i data-lucide="code" color="#3B82F6"></i><p style="font-size:0.7rem; margin-top:5px">Development</p></div>
+                <div style="text-align: center;"><i data-lucide="palette" color="#3B82F6"></i><p style="font-size:0.7rem; margin-top:5px">Design</p></div>
+                <div style="text-align: center;"><i data-lucide="zap" color="#3B82F6"></i><p style="font-size:0.7rem; margin-top:5px">Performance</p></div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>J.A INTERNATIONAL | Established Excellence</p>
+            <p style="margin-top:10px">Head Office: Dinga, Gujrat, Pakistan</p>
+        </footer>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

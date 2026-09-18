@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A International | Premium Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --royal-purple: #4B0082;
+            --royal-purple-light: #6a0dad;
+            --emerald-green: #10b981;
+            --emerald-dark: #059669;
+            --pure-white: #ffffff;
+            --text-main: #1f2937;
+            --glass-bg: rgba(255, 255, 255, 0.8);
+            --transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa; /* Light background to see the glass effect */
+            height: 200vh; /* Scroll space to test the navbar animation */
+        }
+
+        /* --- NAVIGATION BAR --- */
+        .navbar {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 1200px;
+            z-index: 2000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px) saturate(160%);
+            -webkit-backdrop-filter: blur(15px) saturate(160%);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            padding: 0.7rem 1.5rem;
+            transition: var(--transition);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Navbar Shrunk State on Scroll */
+        .navbar.scrolled {
+            top: 0;
+            width: 100%;
+            max-width: 100%;
+            border-radius: 0;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(75, 0, 130, 0.08);
+            padding: 0.6rem 2rem;
+        }
+
+        /* Logo Styling */
+        .logo-brand {
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-box {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--royal-purple), var(--royal-purple-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            border-radius: 10px;
+            font-size: 1rem;
+            transform: rotate(-5deg);
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(75, 0, 130, 0.2);
+        }
+
+        .logo-brand:hover .logo-box {
+            transform: rotate(0deg) scale(1.1);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-logo-text {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            line-height: 1;
+        }
+
+        .sub-logo-text {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: var(--emerald-green);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        /* Desktop Menu */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .nav-item {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 10px 15px;
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+
+        .nav-item:hover {
+            color: var(--royal-purple);
+            background: rgba(75, 0, 130, 0.05);
+        }
+
+        /* Special Apply Now Button */
+        .apply-btn {
+            background: linear-gradient(135deg, var(--emerald-green), var(--emerald-dark));
+            color: white !important;
+            padding: 12px 25px;
+            margin-left: 10px;
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-green));
+        }
+
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            background: rgba(75, 0, 130, 0.05);
+            border-radius: 10px;
+            border: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .bar {
+            width: 20px;
+            height: 2px;
+            background: var(--royal-purple);
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Mobile Overlay */
+        .mobile-overlay {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--pure-white);
+            z-index: 2500;
+            padding: 100px 40px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .mobile-overlay.active {
+            right: 0;
+        }
+
+        .mobile-link {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--royal-purple);
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* RESPONSIVE LOGIC */
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+            .menu-toggle { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" id="mainNav">
+        <a href="#" class="logo-brand">
+            <div class="logo-box">JA</div>
+            <div class="logo-text">
+                <span class="main-logo-text">J.A INTERNATIONAL</span>
+                <span class="sub-logo-text">Elite Travel Services</span>
+            </div>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="visa.html" class="nav-item">Visas</a>
+            <a href="umrah.html" class="nav-item">Umrah</a>
+            <a href="flights.html" class="nav-item">Flights</a>
+            <a href="group tour.html" class="nav-item">Tours</a>
+            <a href="services.html" class="nav-item">Services</a>
+            <a href="about us.html" class="nav-item apply-btn">About us</a>
+        </div>
+
+        <button class="menu-toggle" id="menuBtn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileMenu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="visa.html" class="mobile-link">Visas</a>
+        <a href="umrah.html" class="mobile-link">Umrah</a>
+        <a href="flights.html" class="mobile-link">Flights</a>
+        <a href="appointment booking.html" class="mobile-link">Appointments</a>
+        <a href="file prepration.html" class="mobile-link">File Prep</a>
+        <a href="about us.html" class="mobile-link" style="color: var(--emerald-green);">About us</a>
+    </div>
+
+    <script>
+        const nav = document.getElementById('mainNav');
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const bars = document.querySelectorAll('.bar');
+
+        // Scroll Effect: Shrink Navbar
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 80) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggle
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            
+            // Hamburger Animation
+            if (mobileMenu.classList.contains('active')) {
+                bars[0].style.transform = "translateY(7px) rotate(45deg)";
+                bars[1].style.opacity = "0";
+                bars[2].style.transform = "translateY(-7px) rotate(-45deg)";
+                menuBtn.style.background = "rgba(255, 0, 0, 0.05)";
+            } else {
+                bars[0].style.transform = "none";
+                bars[1].style.opacity = "1";
+                bars[2].style.transform = "none";
+                menuBtn.style.background = "rgba(75, 0, 130, 0.05)";
+            }
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umrah Elite | J.A INTERNATIONAL</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Outfit:wght@900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { --gold: #B89146; --emerald: #064E3B; --white: #FFFFFF; --bg: #F8FAFC; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: #1E293B; }
+
+        /* --- EXCLUSIVE HEADER --- */
+        .u-header { 
+            background: linear-gradient(rgba(6, 78, 59, 0.8), rgba(6, 78, 59, 0.9)), 
+            url('https://images.unsplash.com/photo-1565019053023-522f165fb2c2?auto=format&fit=crop&q=80&w=1500');
+            background-size: cover; background-position: center;
+            padding: 100px 0 150px; text-align: center; color: var(--white);
+        }
+        .u-header h1 { font-family: 'Outfit'; font-size: 3.5rem; margin-bottom: 10px; }
+        .u-header p { font-size: 1.2rem; opacity: 0.9; font-weight: 500; }
+        .arabic { font-family: 'Amiri', serif; font-size: 2.5rem; color: var(--gold); margin-bottom: 15px; }
+
+        /* --- PRE-DEFINED TIERS (The Comparison) --- */
+        .tiers-section { margin-top: -80px; padding-bottom: 60px; }
+        .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .tier-card { 
+            background: var(--white); border-radius: 35px; padding: 40px; 
+            border: 1px solid #E2E8F0; transition: 0.4s; position: relative; overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+        }
+        .tier-card:hover { transform: translateY(-10px); border-color: var(--gold); }
+        .tier-card.featured { border: 2px solid var(--gold); }
+        .tier-badge { background: var(--gold); color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.7rem; font-weight: 800; position: absolute; top: 20px; right: 20px; }
+        
+        .tier-card h3 { font-family: 'Outfit'; font-size: 1.8rem; margin-bottom: 20px; color: var(--emerald); }
+        .tier-features { list-style: none; margin-bottom: 30px; }
+        .tier-features li { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; font-size: 0.95rem; font-weight: 600; }
+        .tier-features i { color: var(--gold); width: 18px; }
+
+        /* --- CUSTOM ARCHITECT (Separated Section) --- */
+        .builder-section { background: var(--white); padding: 80px 0; border-radius: 60px 60px 0 0; }
+        .builder-container { background: var(--bg); padding: 50px; border-radius: 40px; border: 2px dashed #CBD5E1; }
+        .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+        
+        .field { display: flex; flex-direction: column; gap: 8px; }
+        .field label { font-weight: 800; font-size: 0.75rem; color: var(--emerald); text-transform: uppercase; letter-spacing: 1px; }
+        .field select { padding: 15px; border-radius: 12px; border: 1px solid #E2E8F0; font-weight: 700; outline: none; background: white; }
+
+        .btn-wa { 
+            grid-column: 1 / -1; background: var(--emerald); color: white; padding: 20px; 
+            border-radius: 15px; border: none; font-weight: 900; font-size: 1.1rem; 
+            cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .u-header h1 { font-size: 2.2rem; }
+            .builder-container { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="u-header">
+        <div class="container">
+            <div class="arabic">لَبَّيْكَ اللّٰهُمَّ لَبَّيْكَ</div>
+            <h1>Your Journey, Our Honor</h1>
+            <p>J.A International: Trusted Excellence in Sacred Travels</p>
+        </div>
+    </section>
+
+    <div class="container tiers-section">
+        <div class="tier-grid">
+            <div class="tier-card">
+                <h3>Economy</h3>
+                <ul class="tier-features">
+                    <li><i data-lucide="check-circle-2"></i> Budget Friendly Hotels</li>
+                    <li><i data-lucide="check-circle-2"></i> 24/7 Shuttle Service</li>
+                    <li><i data-lucide="check-circle-2"></i> Group Assistance</li>
+                    <li><i data-lucide="check-circle-2"></i> Basic Ziarat Included</li>
+                </ul>
+                <button class="btn-wa" style="padding: 12px; font-size: 0.9rem;" onclick="quickInquiry('Economy')">INQUIRE ECONOMY</button>
+            </div>
+            <div class="tier-card featured">
+                <span class="tier-badge">MOST POPULAR</span>
+                <h3>Medium</h3>
+                <ul class="tier-features">
+                    <li><i data-lucide="check-circle-2"></i> 3/4 Star Hotels (Walking)</li>
+                    <li><i data-lucide="check-circle-2"></i> Breakfast Included</li>
+                    <li><i data-lucide="check-circle-2"></i> Private Transfer (Optional)</li>
+                    <li><i data-lucide="check-circle-2"></i> Guided Ziarats</li>
+                </ul>
+                <button class="btn-wa" style="padding: 12px; font-size: 0.9rem;" onclick="quickInquiry('Medium')">INQUIRE MEDIUM</button>
+            </div>
+            <div class="tier-card">
+                <h3>Premium</h3>
+                <ul class="tier-features">
+                    <li><i data-lucide="check-circle-2"></i> 5-Star Front Row Hotels</li>
+                    <li><i data-lucide="check-circle-2"></i> Full Board Catering</li>
+                    <li><i data-lucide="check-circle-2"></i> Private Luxury GMC</li>
+                    <li><i data-lucide="check-circle-2"></i> VIP Visa Processing</li>
+                </ul>
+                <button class="btn-wa" style="padding: 12px; font-size: 0.9rem;" onclick="quickInquiry('Premium')">INQUIRE PREMIUM</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="builder-section">
+        <div class="container">
+            <div class="builder-container">
+                <h2 style="font-family:'Outfit'; font-size: 2rem; color: var(--emerald); text-align: center;">Build Your Custom Package</h2>
+                <div class="form-grid">
+                    <div class="field">
+                        <label>Nights in Makkah</label>
+                        <select id="makNights">
+                            <script>for(let i=1; i<=10; i++) document.write(`<option value="${i}">${i} Night${i>1?'s':''}</option>`)</script>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Nights in Madinah</label>
+                        <select id="madNights">
+                            <script>for(let i=1; i<=10; i++) document.write(`<option value="${i}">${i} Night${i>1?'s':''}</option>`)</script>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Traveler Group</label>
+                        <select id="travType">
+                            <option>Solo Traveler</option>
+                            <option selected>Family Group</option>
+                            <option>Group (more Members)</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Transport</label>
+                        <select id="trans">
+                            <option>Bus (Sharing)</option>
+                            <option selected>Private SUV/GMC</option>
+                            <option>VIP Luxury Car</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label>Distance to Haram</label>
+                        <select id="dist">
+                            <option>0-300m (Closest)</option>
+                            <option>500m-800m (Standard)</option>
+                            <option>Shuttle Required</option>
+                        </select>
+                    </div>
+                    <button class="btn-wa" onclick="sendCustomUmrah()">
+                        <i data-lucide="message-circle"></i> GET CUSTOM QUOTATION ON WHATSAPP
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        lucide.createIcons();
+
+        function quickInquiry(tier) {
+            const msg = `*J.A INTERNATIONAL - UMRAH*%0A*Inquiry for:* ${tier} Package%0APlease share details and current availability.`;
+            window.open(`https://wa.me/923009878600?text=${msg}`);
+        }
+
+        function sendCustomUmrah() {
+            const mak = document.getElementById('makNights').value;
+            const mad = document.getElementById('madNights').value;
+            const type = document.getElementById('travType').value;
+            const trans = document.getElementById('trans').value;
+            const dist = document.getElementById('dist').value;
+
+            const text = `*J.A INTL - CUSTOM UMRAH*%0A` +
+                         `*Stay:* Makkah (${mak}) | Madinah (${mad})%0A` +
+                         `*Group:* ${type}%0A` +
+                         `*Hotel Dist:* ${dist}%0A` +
+                         `*Transport:* ${trans}%0A%0A` +
+                         `Provide best quote based on these requirements.`;
+            window.open(`https://wa.me/923009878600?text=${encodeURIComponent(text)}`);
+        }
+    </script>
+</body>
+</html>

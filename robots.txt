@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Disallow searching and private accounts
+Disallow: /search/
+Disallow: /account/
+Disallow: /login/
+
+# Sitemaps help search engines find your tours faster
+Sitemap: https://jainternationaltravel.com/sitemap_index.xml

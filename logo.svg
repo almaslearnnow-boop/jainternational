@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" fill="#6D28D9" rx="10"/>
+  <text x="100" y="35" text-anchor="middle" fill="white" font-family="Arial" font-size="24" font-weight="bold">J.A INTERNATIONAL</text>
+  <circle cx="20" cy="30" r="8" fill="#22C55E"/>
+  <path d="M16 26 L20 24 L22 26 L20 28 Z" fill="white"/>
+</svg></content>
+<parameter name="filePath">e:\OneDrive\Desktop\j.a international travel\logo.svg

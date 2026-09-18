@@ -1,0 +1,1921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>J.A International Travel &amp; Tours | Visa, Umrah, Flights &amp; Turkey Study Visa</title>
+    <meta name="description" content="J.A International Travel &amp; Tours — global visa consultancy, Umrah packages, flight booking and Turkey study visa guidance covering university admission, documentation and student visa processing.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://jainternationaltravel.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="J.A International Travel &amp; Tours">
+    <meta property="og:title" content="J.A International Travel &amp; Tours | Visa, Umrah, Flights &amp; Turkey Study Visa">
+    <meta property="og:description" content="Elite visa consultancy, premium Umrah journeys, global ticketing and professional Turkey study visa guidance — university admission, documentation and student visa support.">
+    <meta property="og:url" content="https://jainternationaltravel.com/">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="J.A International Travel &amp; Tours | Visa, Umrah, Flights &amp; Turkey Study Visa">
+    <meta name="twitter:description" content="Global visa consultancy, Umrah packages, flight booking and Turkey study visa guidance from J.A International Travel &amp; Tours.">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1748368487724934"
+     crossorigin="anonymous"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700;800&family=Outfit:wght@600;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+        :root {
+            --purple: #6D28D9;
+            --purple-light: #8B5CF6;
+            --green: #22C55E;
+            --white: #FFFFFF;
+            --soft-gray: #F8FAFC;
+            --border: #E2E8F0;
+            --text-main: #0F172A;
+            --text-muted: #64748B;
+            --shadow: 0 25px 50px -12px rgba(109, 40, 217, 0.15);
+            --transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+        
+        body { 
+            background: var(--white); 
+            color: var(--text-main); 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 25px; }
+
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed; top: 0; width: 100%; z-index: 9999;
+            background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(25px);
+            border-bottom: 1px solid var(--border); padding: 12px 0;
+            transition: var(--transition);
+        }
+        nav.scrolled { padding: 8px 0; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; z-index: 10001; }
+        .logo-icon { 
+            width: 48px; height: 48px; background: linear-gradient(135deg, var(--purple), var(--green)); 
+            border-radius: 14px; display: grid; place-items: center; color: white; 
+            font-weight: 900; font-size: 1.1rem; box-shadow: 0 8px 20px rgba(109, 40, 217, 0.3);
+        }
+        .logo-text { font-family: 'Outfit'; font-weight: 900; font-size: 1.5rem; color: var(--purple); letter-spacing: -1px; }
+        .logo-text span { color: var(--green); }
+
+        .nav-links { display: flex; gap: 5px; align-items: center; }
+        .nav-item { 
+            text-decoration: none; color: var(--text-main); font-weight: 700; font-size: 0.85rem; 
+            padding: 10px 18px; border-radius: 12px; text-transform: uppercase; transition: var(--transition);
+            letter-spacing: 0.5px;
+        }
+        .nav-item:hover { background: var(--soft-gray); color: var(--purple); transform: translateY(-2px); }
+        .nav-item.cta { background: var(--purple); color: white; margin-left: 10px; box-shadow: 0 10px 20px rgba(109, 40, 217, 0.2); }
+        .nav-item.cta:hover { background: var(--green); color: white; box-shadow: 0 10px 20px rgba(34, 197, 94, 0.2); }
+
+        .menu-toggle { display: none; background: var(--soft-gray); border: none; color: var(--purple); padding: 10px; border-radius: 12px; cursor: pointer; z-index: 10001; }
+
+        /* --- HERO --- */
+        .hero { 
+            padding-top: 160px; padding-bottom: 80px; min-height: 90vh; display: flex; align-items: center; 
+            background: radial-gradient(circle at 90% 10%, rgba(34, 197, 94, 0.08), transparent 40%),
+                        radial-gradient(circle at 10% 90%, rgba(109, 40, 217, 0.08), transparent 40%);
+        }
+        .hero-content { max-width: 1000px; margin: 0 auto; text-align: center; }
+        
+        .badge {
+            display: inline-block; padding: 8px 20px; border-radius: 50px; background: rgba(34, 197, 94, 0.1);
+            color: var(--green); font-weight: 800; font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 30px;
+            border: 1px solid rgba(34, 197, 94, 0.2);
+        }
+
+        h1 { font-family: 'Outfit'; font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: 1; font-weight: 900; margin-bottom: 30px; letter-spacing: -3px; color: white; background: var(--green); display: inline-block; padding: 0 0.35em; border-radius: 0.35em; }
+        .accent-text { color: var(--purple--white); position: relative; }
+        .green-text { color: var(--green); }
+
+        .hero-p { font-size: 1.25rem; color: var(--text-muted); max-width: 700px; margin: 0 auto 45px; }
+
+        .btn { 
+            background: var(--purple); color: white; padding: 22px 45px; border-radius: 18px; 
+            font-weight: 800; border: none; cursor: pointer; display: inline-flex; align-items: center; 
+            gap: 12px; transition: var(--transition); box-shadow: 0 20px 40px rgba(109, 40, 217, 0.2); text-decoration: none;
+            font-size: 1rem;
+        }
+        .btn:hover { background: var(--green); transform: translateY(-5px) scale(1.02); box-shadow: 0 20px 40px rgba(34, 197, 94, 0.2); }
+        .btn-secondary { background: white; color: var(--purple); border: 2px solid var(--purple); box-shadow: none; }
+        .btn-secondary:hover { background: var(--purple); color: white; border-color: var(--purple); }
+
+        /* --- BENTO GRID --- */
+        .section-header { text-align: center; margin-bottom: 80px; }
+        .section-header h2 { font-family: 'Outfit'; font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900; letter-spacing: -1.5px; }
+        .section-header p { color: var(--text-muted); font-size: 1.1rem; margin-top: 10px; }
+
+        .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 25px; margin-bottom: 100px; }
+        .card { 
+            background: var(--white); border: 1px solid var(--border); border-radius: 35px; 
+            padding: 45px; transition: var(--transition); position: relative; overflow: hidden;
+            display: flex; flex-direction: column; justify-content: flex-end; min-height: 320px;
+        }
+        .card:hover { border-color: var(--purple); box-shadow: var(--shadow); transform: translateY(-10px); }
+        .card-icon { 
+            position: absolute; top: 40px; left: 45px; width: 60px; height: 60px; 
+            background: var(--soft-gray); border-radius: 18px; display: grid; place-items: center;
+            color: var(--purple); transition: var(--transition);
+        }
+        .card:hover .card-icon { background: var(--purple); color: white; transform: rotate(-10deg); }
+        
+        .card h3 { font-family: 'Outfit'; font-size: 1.8rem; margin-bottom: 12px; color: var(--text-main); }
+        .card p { color: var(--text-muted); font-size: 1rem; margin-bottom: 25px; }
+
+        .span-8 { grid-column: span 8; }
+        .span-4 { grid-column: span 4; }
+
+        /* --- TICKER --- */
+        .ticker { background: #0F172A; padding: 25px 0; overflow: hidden; white-space: nowrap; margin: 60px 0; }
+        .ticker-inner { display: inline-block; animation: scroll 40s linear infinite; }
+        .ticker-item { 
+            display: inline-flex; align-items: center; gap: 12px; font-weight: 800; 
+            margin-right: 80px; color: rgba(255,255,255,0.6); font-size: 1rem; letter-spacing: 1px;
+        }
+        .ticker-item i { color: var(--green); }
+
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+        /* --- CONTACT AREA --- */
+        .contact-area { padding: 100px 0; background: #0F172A; color: white; border-radius: 60px; margin: 60px 20px; position: relative; overflow: hidden; }
+        .contact-area::before {
+            content: ''; position: absolute; top: 0; right: 0; width: 40%; height: 100%;
+            background: linear-gradient(to left, rgba(109, 40, 217, 0.1), transparent);
+        }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; position: relative; z-index: 2; }
+        
+        .contact-info h2 { font-family: 'Outfit'; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 30px; }
+        .info-pill { 
+            display: flex; align-items: center; gap: 20px; background: rgba(255,255,255,0.05); 
+            padding: 20px; border-radius: 20px; margin-bottom: 15px; border: 1px solid rgba(255,255,255,0.1);
+            transition: var(--transition);
+        }
+        .info-pill:hover { background: rgba(255,255,255,0.1); transform: translateX(10px); }
+        .info-pill i { color: var(--green); }
+
+        .form-card { background: white; padding: 50px; border-radius: 40px; box-shadow: 0 30px 60px rgba(0,0,0,0.3); }
+        .input-group { margin-bottom: 15px; }
+        input, select, textarea { 
+            width: 100%; padding: 20px; border-radius: 15px; border: 1px solid #E2E8F0; 
+            background: #F8FAFC; color: var(--text-main); font-family: inherit; font-size: 1rem; transition: var(--transition);
+        }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: var(--purple); background: white; box-shadow: 0 0 0 4px rgba(109, 40, 217, 0.1); }
+
+        /* --- WHATSAPP --- */
+        .wa-giant {
+            position: fixed; bottom: 30px; right: 30px; z-index: 10000;
+            background: var(--green); color: white; padding: 15px 25px; border-radius: 50px;
+            display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800;
+            box-shadow: 0 20px 40px rgba(34, 197, 94, 0.4); transition: var(--transition);
+        }
+        .wa-giant:hover { transform: scale(1.05) translateY(-5px); background: #1eb054; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 1024px) {
+            .nav-links { 
+                position: fixed; top: 0; right: -100%; height: 100vh; width: 100%; 
+                background: white; flex-direction: column; padding: 120px 40px; 
+                transition: 0.5s cubic-bezier(0.77, 0, 0.175, 1); z-index: 10000;
+            }
+            .nav-links.active { right: 0; }
+            .nav-item { font-size: 1.5rem; width: 100%; text-align: center; }
+            .menu-toggle { display: block; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .span-8, .span-4 { grid-column: span 12; }
+            .form-card { padding: 30px; }
+            .hero { text-align: center; padding-top: 140px; }
+        }
+
+        /* ============================================================
+           🇹🇷 TURKEY STUDY VISA — SECTION  (added)
+           All selectors prefixed with .turkey-study- to avoid clashes
+           ============================================================ */
+        .turkey-study-section { padding: 20px 0 40px; }
+
+        .turkey-study-kicker {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            background: rgba(109, 40, 217, 0.08);
+            border: 1px solid rgba(109, 40, 217, 0.18);
+            color: var(--purple);
+            font-weight: 800;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            margin-bottom: 22px;
+        }
+
+        .turkey-study-highlight { color: var(--purple); }
+
+        .turkey-study-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .turkey-study-item {
+            position: relative;
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            padding: 32px 26px;
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .turkey-study-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(109, 40, 217, 0.06), rgba(34, 197, 94, 0.06));
+            opacity: 0;
+            transition: var(--transition);
+            pointer-events: none;
+        }
+        .turkey-study-item:hover {
+            transform: translateY(-8px);
+            border-color: var(--purple);
+            box-shadow: var(--shadow);
+        }
+        .turkey-study-item:hover::before { opacity: 1; }
+
+        .turkey-study-item-icon {
+            font-size: 1.7rem;
+            line-height: 1;
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 1;
+        }
+        .turkey-study-item h3 {
+            font-family: 'Outfit';
+            font-size: 1.15rem;
+            font-weight: 900;
+            letter-spacing: -0.4px;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+        .turkey-study-item p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* --- city strip --- */
+        .turkey-study-cities {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 18px 26px;
+            padding: 26px 30px;
+            border-radius: 30px;
+            background: linear-gradient(120deg, rgba(109, 40, 217, 0.06), rgba(34, 197, 94, 0.06));
+            border: 1px solid var(--border);
+            margin-bottom: 46px;
+        }
+        .turkey-study-cities-head {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Outfit';
+            font-weight: 900;
+            font-size: 1.15rem;
+            letter-spacing: -0.5px;
+            color: var(--text-main);
+            white-space: nowrap;
+        }
+        .turkey-study-city-list {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .turkey-study-city {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 18px;
+            border-radius: 50px;
+            background: var(--white);
+            border: 1px solid var(--border);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--text-main);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+        .turkey-study-city:hover {
+            transform: translateY(-3px);
+            border-color: var(--purple);
+            color: var(--purple);
+            box-shadow: 0 12px 24px -14px rgba(109, 40, 217, 0.5);
+        }
+        .turkey-study-city-emoji { font-size: 0.95rem; line-height: 1; }
+
+        /* --- CTA --- */
+        .turkey-study-cta {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            text-align: center;
+        }
+        .turkey-study-apply-btn {
+            animation: turkey-study-pulse 3.4s ease-in-out infinite;
+        }
+        .turkey-study-apply-btn:hover { animation-play-state: paused; }
+        @keyframes turkey-study-pulse {
+            0%, 100% { box-shadow: 0 20px 40px rgba(109, 40, 217, 0.20); }
+            50%      { box-shadow: 0 22px 46px rgba(109, 40, 217, 0.38); }
+        }
+        .turkey-study-cta-note {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        /* ============================================================
+           🎬 TURKEY STUDY — 10 SECOND CINEMATIC MODAL (added)
+           ============================================================ */
+        .turkey-study-modal {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #04060c;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.45s ease, visibility 0.45s ease;
+        }
+        .turkey-study-modal.is-open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .turkey-study-stage {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #0b1020;
+        }
+
+        /* --- scenes --- */
+        .turkey-study-scene {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 96px 22px 120px;
+            opacity: 0;
+            transform: scale(1.04);
+            transition: opacity 0.7s ease, transform 1.6s ease;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .turkey-study-scene.is-active {
+            opacity: 1;
+            transform: scale(1);
+            pointer-events: auto;
+        }
+
+        .turkey-study-scene-inner {
+            position: relative;
+            z-index: 2;
+            max-width: 760px;
+            width: 100%;
+        }
+
+        .turkey-study-scene-title {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            font-size: clamp(1.9rem, 6.4vw, 4rem);
+            line-height: 1.05;
+            letter-spacing: -1.5px;
+            color: #ffffff;
+            text-shadow: 0 8px 34px rgba(0, 0, 0, 0.5);
+            margin: 0;
+        }
+        .turkey-study-scene-sub {
+            margin-top: 16px;
+            font-size: clamp(0.78rem, 2.6vw, 1rem);
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.78);
+        }
+
+        .turkey-study-flag {
+            display: block;
+            font-size: clamp(3.6rem, 15vw, 8rem);
+            line-height: 1;
+            margin-bottom: 22px;
+            animation: turkey-study-float 3.6s ease-in-out infinite;
+        }
+        @keyframes turkey-study-float {
+            0%, 100% { transform: translateY(0); }
+            50%      { transform: translateY(-10px); }
+        }
+
+        /* --- silhouettes --- */
+        .turkey-study-silhouette {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 46%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* --- scene backgrounds --- */
+        .turkey-study-scene--intro {
+            background: radial-gradient(circle at 50% 42%, #c2101c 0%, #7a0a12 45%, #170409 100%);
+        }
+        .turkey-study-scene--istanbul {
+            background: linear-gradient(180deg, #061a30 0%, #0e4a72 55%, #f0a03c 100%);
+        }
+        .turkey-study-scene--hagia {
+            background: linear-gradient(180deg, #24104d 0%, #6d28d9 48%, #f97316 100%);
+        }
+        .turkey-study-scene--cappadocia {
+            background: linear-gradient(180deg, #1b1740 0%, #93154a 52%, #fb923c 100%);
+        }
+        .turkey-study-scene--ankara {
+            background: linear-gradient(180deg, #0b1220 0%, #3730a3 62%, #1f9d55 130%);
+        }
+        .turkey-study-scene--future {
+            background: linear-gradient(180deg, #04211f 0%, #0d6b60 58%, #22c55e 130%);
+        }
+        .turkey-study-scene--final {
+            background:
+                radial-gradient(circle at 50% 32%, rgba(109, 40, 217, 0.55), transparent 62%),
+                linear-gradient(180deg, #0b1020 0%, #1a0b2e 100%);
+        }
+
+        /* --- top bar (skip + close) --- */
+        .turkey-study-topbar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: calc(14px + env(safe-area-inset-top, 0px)) 18px 14px;
+        }
+
+        .turkey-study-skip,
+        .turkey-study-close {
+            font-family: inherit;
+            font-weight: 800;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            backdrop-filter: blur(8px);
+            transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+        }
+        .turkey-study-skip {
+            font-size: 0.82rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 12px 20px;
+            border-radius: 50px;
+            min-height: 44px;
+        }
+        .turkey-study-close {
+            width: 44px;
+            height: 44px;
+            min-width: 44px;
+            border-radius: 50%;
+            font-size: 1.4rem;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .turkey-study-skip:hover,
+        .turkey-study-close:hover {
+            background: rgba(255, 255, 255, 0.22);
+            border-color: rgba(255, 255, 255, 0.55);
+            transform: translateY(-2px);
+        }
+        .turkey-study-skip:focus-visible,
+        .turkey-study-close:focus-visible,
+        .turkey-study-wa-btn:focus-visible,
+        .turkey-study-apply-btn:focus-visible {
+            outline: 3px solid #22c55e;
+            outline-offset: 3px;
+        }
+
+        /* --- progress bar --- */
+        .turkey-study-progress {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.14);
+            z-index: 10;
+        }
+        .turkey-study-progress-bar {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, #6d28d9, #22c55e);
+            animation: turkey-study-progress 10s linear forwards;
+        }
+        @keyframes turkey-study-progress {
+            from { width: 0; }
+            to   { width: 100%; }
+        }
+
+        /* --- final scene WhatsApp CTA --- */
+        .turkey-study-wa-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 34px;
+            padding: 18px 34px;
+            min-height: 56px;
+            border-radius: 50px;
+            background: #25d366;
+            color: #06301a;
+            font-weight: 900;
+            font-size: 1rem;
+            text-decoration: none;
+            letter-spacing: 0.2px;
+            box-shadow: 0 20px 45px -14px rgba(37, 211, 102, 0.85);
+            transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1), background 0.3s ease, box-shadow 0.3s ease;
+        }
+        .turkey-study-wa-btn:hover {
+            background: #1fbe5a;
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 26px 55px -16px rgba(37, 211, 102, 0.95);
+        }
+        .turkey-study-wa-btn svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+        .turkey-study-wa-note {
+            margin-top: 16px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.62);
+        }
+
+        .turkey-study-dots {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 26px;
+        }
+        .turkey-study-dots i {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            animation: turkey-study-dot 1.2s ease-in-out infinite;
+        }
+        .turkey-study-dots i:nth-child(2) { animation-delay: 0.15s; }
+        .turkey-study-dots i:nth-child(3) { animation-delay: 0.3s; }
+        @keyframes turkey-study-dot {
+            0%, 100% { opacity: 0.35; transform: translateY(0); }
+            50%      { opacity: 1; transform: translateY(-4px); }
+        }
+
+        /* --- small screens --- */
+        @media (max-width: 480px) {
+            .turkey-study-scene { padding: 88px 16px 104px; }
+            .turkey-study-scene-sub { letter-spacing: 2px; }
+            .turkey-study-skip { padding: 10px 16px; font-size: 0.72rem; }
+            .turkey-study-close { width: 42px; height: 42px; min-width: 42px; }
+            .turkey-study-wa-btn { width: 100%; padding: 16px 20px; font-size: 0.92rem; }
+            .turkey-study-cities { padding: 22px 18px; gap: 14px; }
+            .turkey-study-city { padding: 8px 14px; font-size: 0.78rem; }
+        }
+
+        /* --- landscape phones --- */
+        @media (max-height: 460px) and (orientation: landscape) {
+            .turkey-study-scene { padding: 66px 20px 74px; }
+            .turkey-study-scene-title { font-size: clamp(1.3rem, 4.2vw, 2rem); }
+            .turkey-study-scene-sub { margin-top: 8px; font-size: 0.7rem; letter-spacing: 2px; }
+            .turkey-study-flag { font-size: clamp(2rem, 7vw, 3rem); margin-bottom: 10px; }
+            .turkey-study-wa-btn { margin-top: 16px; padding: 12px 24px; min-height: 46px; }
+            .turkey-study-dots { margin-top: 12px; }
+            .turkey-study-silhouette { height: 60%; }
+        }
+
+        /* --- accessibility: reduced motion --- */
+        @media (prefers-reduced-motion: reduce) {
+            .turkey-study-modal { transition: opacity 0.15s linear; }
+            .turkey-study-scene { transition: opacity 0.15s linear; transform: none !important; }
+            .turkey-study-flag { animation: none; }
+            .turkey-study-apply-btn { animation: none; }
+            .turkey-study-dots i { animation: none; opacity: 0.7; }
+            .turkey-study-wa-btn { transition: background 0.15s linear; }
+        }
+    </style>
+
+    <!-- Structured data: Turkey Study Visa service -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Turkey Study Visa Services",
+      "serviceType": "Turkey Study Visa & University Admission Guidance",
+      "description": "Professional guidance for studying in Turkey — university admission guidance, documentation assistance, student visa guidance and study abroad consultation for students in Pakistan.",
+      "provider": {
+        "@type": "TravelAgency",
+        "name": "J.A International Travel & Tours",
+        "url": "https://jainternationaltravel.com/",
+        "telephone": "+923009878600",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Fazal Plaza, Dhulyan Chowk, Dinga",
+          "addressLocality": "Gujrat",
+          "addressCountry": "PK"
+        }
+      },
+      "areaServed": { "@type": "Country", "name": "Pakistan" },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://wa.me/923009878600",
+        "servicePhone": "+923009878600"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">J.A</div>
+                <div class="logo-text">J.A <span>INTERNATIONAL</span></div>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="visa.html" class="nav-item">Visas</a>
+                <a href="umrah.html" class="nav-item">Umrah</a>
+                <a href="flights.html" class="nav-item">Flights</a>
+                <a href="group tour.html" class="nav-item">Tours</a>
+                <a href="appointment booking.html" class="nav-item">Appointments</a>
+                <a href="file prepration.html" class="nav-item">File Prep</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="about us.html" class="nav-item cta">About us</a>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()"><i data-lucide="menu" id="menuIcon"></i></button>
+        </div>
+    </nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>Flight Search | Jain International Travel</title>
+  <style>
+    /* ---------- RESET (scoped) ---------- */
+    .jit-flight-wrapper * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .jit-flight-wrapper {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #f5f9ff 0%, #eef2f8 100%);
+      width: 100%;
+      padding: 2.5rem 1rem;
+    }
+
+    /* main card */
+    .jit-flight-card {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 2.5rem;
+      padding: 2rem 2rem 2.2rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.02);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .jit-flight-card:hover {
+      box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* header */
+    .jit-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .jit-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 0.25rem;
+    }
+
+    .jit-brand i {
+      font-size: 2.3rem;
+      color: #0466ff;
+      filter: drop-shadow(0 2px 6px rgba(4,102,255,0.2));
+    }
+
+    .jit-brand h3 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+
+    .jit-header h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #0a0c10;
+      margin: 0.5rem 0 0.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .jit-header h2 i {
+      font-size: 1.6rem;
+      color: #0466ff;
+    }
+
+    .jit-sub {
+      color: #475569;
+      font-size: 1rem;
+      font-weight: 450;
+      margin-top: 6px;
+    }
+
+    .jit-divider {
+      height: 3px;
+      background: linear-gradient(90deg, #0466ff, #b6d0ff, #0466ff);
+      width: 90px;
+      margin: 1rem auto 0;
+      border-radius: 3px;
+    }
+
+    /* form grid */
+    .jit-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .jit-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .jit-field {
+      flex: 1;
+      min-width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    /* responsive columns */
+    @media (min-width: 640px) {
+      .jit-field {
+        min-width: calc(50% - 0.625rem);
+      }
+      .jit-flight-card {
+        padding: 2.4rem 2.2rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .jit-field {
+        min-width: 0;
+      }
+    }
+
+    .jit-field label {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #1e293b;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .jit-field label i {
+      font-size: 0.85rem;
+      color: #0466ff;
+    }
+
+    .jit-field input,
+    .jit-field select {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 1.8rem;
+      padding: 0.9rem 1.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #0f172a;
+      font-family: inherit;
+      transition: all 0.2s;
+      outline: none;
+      width: 100%;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .jit-field select {
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%230466ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>');
+      background-repeat: no-repeat;
+      background-position: right 1.2rem center;
+      padding-right: 2.6rem;
+    }
+
+    .jit-field input:focus,
+    .jit-field select:focus {
+      border-color: #0466ff;
+      box-shadow: 0 0 0 4px rgba(4, 102, 255, 0.12);
+    }
+
+    input[type="date"] {
+      color-scheme: light;
+      color: #0f172a;
+    }
+
+    /* traveler counters group (modern, clean) */
+    .traveler-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      background: #fafcff;
+      padding: 0.75rem 1rem;
+      border-radius: 2rem;
+      border: 1.5px solid #e2e8f0;
+      transition: all 0.2s;
+    }
+    .traveler-group:focus-within {
+      border-color: #0466ff;
+      box-shadow: 0 0 0 3px rgba(4,102,255,0.1);
+    }
+    .traveler-item {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 2rem;
+      border: 1px solid #eef2ff;
+    }
+    .traveler-item span {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1e293b;
+    }
+    .traveler-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .traveler-controls button {
+      background: #f1f5f9;
+      border: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #0466ff;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .traveler-controls button:hover {
+      background: #e2e8f0;
+      transform: scale(1.02);
+    }
+    .traveler-controls button:active {
+      transform: scale(0.96);
+    }
+    .traveler-controls .count {
+      min-width: 28px;
+      text-align: center;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    @media (max-width: 550px) {
+      .traveler-group {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .traveler-item {
+        justify-content: space-between;
+      }
+    }
+
+    /* button */
+    .jit-search-btn {
+      background: #0f172a;
+      border: none;
+      border-radius: 3rem;
+      padding: 1rem 1.8rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      font-family: inherit;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      margin-top: 0.8rem;
+      width: 100%;
+    }
+
+    .jit-search-btn i {
+      font-size: 1.2rem;
+    }
+
+    .jit-search-btn:hover {
+      background: #1e293b;
+      transform: translateY(-3px);
+      box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.25);
+    }
+
+    .jit-search-btn:active {
+      transform: translateY(1px);
+    }
+
+    /* WhatsApp hint */
+    .jit-wa-hint {
+      text-align: center;
+      margin-top: 1.8rem;
+      font-size: 0.75rem;
+      color: #334155;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #f1f5f9;
+      padding: 0.5rem 1.6rem;
+      border-radius: 3rem;
+      width: auto;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .jit-wa-hint i {
+      color: #25D366;
+      font-size: 1rem;
+    }
+
+    /* animation */
+    @keyframes slideFade {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .jit-flight-card {
+      animation: slideFade 0.5s ease forwards;
+    }
+
+    /* mobile tweaks */
+    @media (max-width: 580px) {
+      .jit-flight-wrapper {
+        padding: 1.2rem 0.8rem;
+      }
+      .jit-flight-card {
+        padding: 1.4rem;
+        border-radius: 1.8rem;
+      }
+      .jit-header h2 {
+        font-size: 1.55rem;
+      }
+      .jit-brand h3 {
+        font-size: 1.45rem;
+      }
+      .jit-field input, .jit-field select {
+        padding: 0.75rem 1rem;
+      }
+      .jit-search-btn {
+        padding: 0.8rem;
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .jit-field input, .jit-field select, .jit-search-btn {
+        font-size: 16px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0; background:#f0f4fa;"> 
+  <!-- Jain International Travel - Flight Search Widget -->
+  <div class="jit-flight-wrapper">
+    <div class="jit-flight-card">
+      <div class="jit-header">
+        <div class="jit-brand">
+          <i class="fas fa-globe-asia"></i>
+          <h3>Ja International Travel</h3>
+        </div>
+        <h2>
+          <i class="fas fa-plane-departure"></i> 
+          Best Flight Deals
+        </h2>
+        <p class="jit-sub">Compare 600+ airlines · Instant WhatsApp quote · Expert support</p>
+        <div class="jit-divider"></div>
+      </div>
+
+      <div class="jit-form">
+        <div class="jit-row">
+          <div class="jit-field">
+            <label><i class="fas fa-map-marker-alt"></i> From</label>
+            <input type="text" id="jitFrom" placeholder="City or airport" value="Dubai (DXB)">
+          </div>
+          <div class="jit-field">
+            <label><i class="fas fa-location-dot"></i> To</label>
+            <input type="text" id="jitTo" placeholder="Destination" value="Lahore (LHE)">
+          </div>
+        </div>
+
+        <div class="jit-row">
+          <div class="jit-field">
+            <label><i class="fas fa-calendar-alt"></i> Departure</label>
+            <input type="date" id="jitDepart" value="2026-07-10">
+          </div>
+          <div class="jit-field">
+            <label><i class="fas fa-calendar-week"></i> Return (optional)</label>
+            <input type="date" id="jitReturn" value="2026-07-20">
+          </div>
+        </div>
+
+        <!-- Separate traveler controls: adults, children, infants (per selection one) -->
+        <div class="jit-field">
+          <label><i class="fas fa-user-friends"></i> Travelers</label>
+          <div class="traveler-group" id="travelerGroup">
+            <div class="traveler-item">
+              <span><i class="fas fa-user"></i> Adults (12+)</span>
+              <div class="traveler-controls">
+                <button type="button" class="dec-adult">-</button>
+                <span class="count" id="adultCount">1</span>
+                <button type="button" class="inc-adult">+</button>
+              </div>
+            </div>
+            <div class="traveler-item">
+              <span><i class="fas fa-child"></i> Children (2-11)</span>
+              <div class="traveler-controls">
+                <button type="button" class="dec-child">-</button>
+                <span class="count" id="childCount">0</span>
+                <button type="button" class="inc-child">+</button>
+              </div>
+            </div>
+            <div class="traveler-item">
+              <span><i class="fas fa-baby-carriage"></i> Infants (under 2)</span>
+              <div class="traveler-controls">
+                <button type="button" class="dec-infant">-</button>
+                <span class="count" id="infantCount">0</span>
+                <button type="button" class="inc-infant">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="jit-row">
+          <div class="jit-field">
+            <label><i class="fas fa-chair"></i> Cabin class</label>
+            <select id="jitCabin">
+              <option value="Economy">Economy</option>
+              <option value="Premium Economy">Premium Economy</option>
+              <option value="Business">Business</option>
+              <option value="First Class">First Class</option>
+            </select>
+          </div>
+          <div class="jit-field">
+            <label><i class="fas fa-ticket-alt"></i> Preferred airline (optional)</label>
+            <input type="text" id="jitAirline" placeholder="Any / specific airline">
+          </div>
+        </div>
+
+        <button class="jit-search-btn" id="jitFlightBtn">
+          <i class="fas fa-search"></i> Check flights
+          <i class="fab fa-whatsapp"></i>
+        </button>
+      </div>
+
+      <div style="display: flex; justify-content: center;">
+        <div class="jit-wa-hint">
+          <i class="fab fa-whatsapp"></i> 
+          <span>WhatsApp response within 5 min </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // WhatsApp number
+      const WA_NUMBER = "923009878600";
+
+      // Traveler counters logic
+      let adults = 1;
+      let children = 0;
+      let infants = 0;
+
+      const adultSpan = document.getElementById('adultCount');
+      const childSpan = document.getElementById('childCount');
+      const infantSpan = document.getElementById('infantCount');
+
+      function updateCountersUI() {
+        if (adultSpan) adultSpan.innerText = adults;
+        if (childSpan) childSpan.innerText = children;
+        if (infantSpan) infantSpan.innerText = infants;
+      }
+
+      // increment / decrement functions
+      function changeAdult(delta) {
+        let newVal = adults + delta;
+        if (newVal >= 1 && newVal <= 9) {
+          adults = newVal;
+          updateCountersUI();
+        }
+      }
+      function changeChild(delta) {
+        let newVal = children + delta;
+        if (newVal >= 0 && newVal <= 6) {
+          children = newVal;
+          updateCountersUI();
+        }
+      }
+      function changeInfant(delta) {
+        let newVal = infants + delta;
+        if (newVal >= 0 && newVal <= 4) {
+          infants = newVal;
+          updateCountersUI();
+        }
+      }
+
+      // attach listeners
+      document.querySelector('.dec-adult')?.addEventListener('click', () => changeAdult(-1));
+      document.querySelector('.inc-adult')?.addEventListener('click', () => changeAdult(1));
+      document.querySelector('.dec-child')?.addEventListener('click', () => changeChild(-1));
+      document.querySelector('.inc-child')?.addEventListener('click', () => changeChild(1));
+      document.querySelector('.dec-infant')?.addEventListener('click', () => changeInfant(-1));
+      document.querySelector('.inc-infant')?.addEventListener('click', () => changeInfant(1));
+
+      // Helper: format date DD/MM/YYYY
+      function formatDateDMY(dateStr) {
+        if (!dateStr) return '';
+        const parts = dateStr.split('-');
+        if (parts.length === 3) return `${parts[2]}/${parts[1]}/${parts[0]}`;
+        return dateStr;
+      }
+
+      // Build professional query message
+      function buildProfessionalMessage() {
+        const from = document.getElementById('jitFrom')?.value.trim() || '';
+        const to = document.getElementById('jitTo')?.value.trim() || '';
+        const departRaw = document.getElementById('jitDepart')?.value || '';
+        const returnRaw = document.getElementById('jitReturn')?.value || '';
+        const cabin = document.getElementById('jitCabin')?.value || 'Economy';
+        const airlinePref = document.getElementById('jitAirline')?.value.trim() || 'Not specified';
+
+        // Validation
+        if (!from || !to) {
+          alert('✈️ Please enter both departure and destination cities.');
+          return null;
+        }
+        if (!departRaw) {
+          alert('📅 Please select a departure date.');
+          return null;
+        }
+
+        const departDate = formatDateDMY(departRaw);
+        const returnDate = returnRaw ? formatDateDMY(returnRaw) : 'One-way trip';
+
+        // Build traveler summary
+        let travelerText = `${adults} Adult${adults !== 1 ? 's' : ''}`;
+        if (children > 0) travelerText += `, ${children} Child${children !== 1 ? 'ren' : ''}`;
+        if (infants > 0) travelerText += `, ${infants} Infant${infants !== 1 ? 's' : ''}`;
+
+        // Crystal clear, professional message
+        const message = `✈️ *FLIGHT REQUEST – JA INTERNATIONAL TRAVEL* ✈️%0A%0A` +
+          `📍 *From:* ${from}%0A` +
+          `📍 *To:* ${to}%0A` +
+          `📅 *Departure:* ${departDate}%0A` +
+          `📆 *Return:* ${returnDate}%0A` +
+          `👥 *Travelers:* ${travelerText}%0A` +
+          `🛋️ *Cabin:* ${cabin}%0A` +
+          `✈️ *Airline preference:* ${airlinePref}%0A%0A` +
+          `🔍 *Please share the best available flight options, schedules, and total fare (taxes included).*%0A` +
+          `🙏 *Customer via website* – jainternationaltravel.com`;
+
+        return message;
+      }
+
+      function sendToWhatsApp() {
+        const msg = buildProfessionalMessage();
+        if (!msg) return;
+        const encoded = encodeURIComponent(msg);
+        const waLink = `https://wa.me/${WA_NUMBER}?text=${encoded}`;
+        window.open(waLink, '_blank');
+      }
+
+      const searchButton = document.getElementById('jitFlightBtn');
+      if (searchButton) {
+        searchButton.addEventListener('click', (e) => {
+          e.preventDefault();
+          searchButton.style.transform = 'scale(0.97)';
+          setTimeout(() => { if (searchButton) searchButton.style.transform = ''; }, 130);
+          sendToWhatsApp();
+        });
+      }
+
+      // Enter key on any input triggers search
+      document.querySelectorAll('.jit-field input, .jit-field select').forEach(el => {
+        el.addEventListener('keypress', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            searchButton?.click();
+          }
+        });
+      });
+
+      // Date validation: return not before departure
+      const departInput = document.getElementById('jitDepart');
+      const returnInput = document.getElementById('jitReturn');
+      function enforceValidDates() {
+        if (departInput?.value && returnInput?.value && returnInput.value < departInput.value) {
+          returnInput.value = departInput.value;
+        }
+      }
+      departInput?.addEventListener('change', enforceValidDates);
+      returnInput?.addEventListener('change', enforceValidDates);
+
+      // Set default dates if empty
+      const today = new Date().toISOString().split('T')[0];
+      if (departInput && !departInput.value) departInput.value = today;
+      if (returnInput && !returnInput.value && departInput?.value) {
+        let nextWeek = new Date();
+        nextWeek.setDate(nextWeek.getDate() + 7);
+        returnInput.value = nextWeek.toISOString().split('T')[0];
+        enforceValidDates();
+      }
+
+      // ensure at least 1 adult exists
+      updateCountersUI();
+    })();
+  </script>
+</body>
+</html>
+    <section class="hero container">
+        <div class="hero-content">
+            <div class="badge">TRUSTED BY 5000+ GLOBAL CLIENTS</div>
+            <h1>Your Gateway to the <span class="accent-text">Entire</span> World <span class="green-text">Starts Here.</span></h1>
+            <p class="hero-p">
+                Elite visa consultancy, premium Umrah spiritual journeys, and global ticketing. J.A International combines legal expertise with luxury service to make your migration seamless.
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="javascript:void(0)" onclick="scrollToContact()" class="btn">START YOUR PROCESS <i data-lucide="arrow-right"></i></a>
+                <a href="services.html" class="btn btn-secondary">EXPLORE SERVICES</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-inner">
+            <span class="ticker-item"><i data-lucide="plane"></i> EMIRATES</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> QATAR AIRWAYS</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> TURKISH AIRLINES</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> SAUDIA</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> ETIHAD</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> BRITISH AIRWAYS</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> AIR BLUE</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> PIA</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> FLY JINNAH</span>
+            <span class="ticker-item"><i data-lucide="plane"></i> AIR SIAL</span>
+        </div>
+    </div>
+
+    <section class="container" id="services">
+        <div class="section-header">
+            <h2>The <span class="accent-text">Elite</span> Ecosystem</h2>
+            <p>Direct Access to Global Mobility & Spiritual Excellence</p>
+        </div>
+
+        <div class="bento-grid">
+            <div class="card span-8">
+                <div class="card-icon"><i data-lucide="globe-2" size="32"></i></div>
+                <h3>Global Visa Hub</h3>
+                <p>Strategic visa filing for USA, UK, Canada, Australia, and Schengen. We manage your bank statement credibility and interview preparation.</p>
+                <a href="visa.html" class="btn" style="padding: 12px 30px; font-size: 0.9rem; width: fit-content;">EXPLORE DESTINATIONS</a>
+            </div>
+
+            <div class="card span-4" style="background: var(--purple); color: white; border: none;">
+                <div class="card-icon" style="background: rgba(255,255,255,0.1); color: white;"><i data-lucide="moon" size="32"></i></div>
+                <h3 style="color: white;">Umrah 2026</h3>
+                <p style="color: rgba(255,255,255,0.8);">Executive 5-Star spiritual journeys. Premium hotels in Makkah & Madinah with VIP transport.</p>
+                <a href="umrah.html" style="color: var(--green); text-decoration: none; font-weight: 900; font-size: 1.2rem; letter-spacing: 1px;">VIEW PACKAGES →</a>
+            </div>
+
+            <div class="card span-4">
+                <div class="card-icon"><i data-lucide="calendar-check" size="28"></i></div>
+                <h3>Priority Slots</h3>
+                <p>Can't find an appointment? We monitor VFS and Embassy portals 24/7 for urgent slots.</p>
+                <a href="appointment booking.html" style="color: var(--purple); text-decoration: none; font-weight: 700;">Check Availability</a>
+            </div>
+
+            <div class="card span-4">
+                <div class="card-icon"><i data-lucide="shield-check" size="28"></i></div>
+                <h3>File Preparation</h3>
+                <p>Legalization, MOFA attestation, and document translation. We make your file bulletproof.</p>
+                <a href="file prepration.html" style="color: var(--purple); text-decoration: none; font-weight: 700;">Get Started</a>
+            </div>
+
+            <div class="card span-4">
+                <div class="card-icon"><i data-lucide="trending-up" size="28"></i></div>
+                <h3>Business Filer</h3>
+                <p>NTN registration and tax filing services to strengthen your financial travel profile.</p>
+                <a href="services.html" style="color: var(--purple); text-decoration: none; font-weight: 700;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         🇹🇷 TURKEY STUDY VISA — NEW SECTION
+         ============================================================ -->
+    <section class="container turkey-study-section" id="turkey-study-visa" aria-labelledby="turkey-study-heading">
+        <div class="section-header">
+            <div class="turkey-study-kicker">🇹🇷 NEW SERVICE</div>
+            <h2 id="turkey-study-heading">Study in <span class="turkey-study-highlight">Turkey</span> 🇹🇷</h2>
+            <p>Start your journey toward studying in Turkey with professional guidance for university admission, documentation and student visa processing.</p>
+        </div>
+
+        <div class="turkey-study-grid">
+            <article class="turkey-study-item">
+                <div class="turkey-study-item-icon" aria-hidden="true">🎓</div>
+                <h3>University Admission Guidance</h3>
+                <p>Help shortlisting suitable Turkish universities and programmes based on your academic background.</p>
+            </article>
+
+            <article class="turkey-study-item">
+                <div class="turkey-study-item-icon" aria-hidden="true">📄</div>
+                <h3>Documentation Assistance</h3>
+                <p>Support organising, translating and preparing the paperwork your application requires.</p>
+            </article>
+
+            <article class="turkey-study-item">
+                <div class="turkey-study-item-icon" aria-hidden="true">🛂</div>
+                <h3>Student Visa Guidance</h3>
+                <p>Step-by-step guidance through the Turkey student visa application and submission process.</p>
+            </article>
+
+            <article class="turkey-study-item">
+                <div class="turkey-study-item-icon" aria-hidden="true">🌍</div>
+                <h3>Study Abroad Consultation</h3>
+                <p>One-to-one consultation covering programmes, costs, timelines and living in Turkey.</p>
+            </article>
+
+            <article class="turkey-study-item">
+                <div class="turkey-study-item-icon" aria-hidden="true">🇹🇷</div>
+                <h3>Turkey Education Opportunities</h3>
+                <p>An overview of study options across Turkey's public and private universities.</p>
+            </article>
+        </div>
+
+        <div class="turkey-study-cities">
+            <div class="turkey-study-cities-head">
+                <span aria-hidden="true">🇹🇷</span>
+                <span>Turkey</span>
+            </div>
+            <div class="turkey-study-city-list">
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🕌</span>Istanbul</span>
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🏛️</span>Ankara</span>
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🌊</span>Izmir</span>
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🏖️</span>Antalya</span>
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🌿</span>Bursa</span>
+                <span class="turkey-study-city"><span class="turkey-study-city-emoji" aria-hidden="true">🎈</span>Cappadocia</span>
+            </div>
+        </div>
+
+        <div class="turkey-study-cta">
+            <button type="button" class="btn turkey-study-apply-btn" id="turkey-study-apply">
+                Apply for Turkey Study Visa
+                <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </button>
+            <p class="turkey-study-cta-note">Direct WhatsApp support from our consultants · Document &amp; admission guidance</p>
+        </div>
+    </section>
+
+    <section class="contact-area container" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Secure Your <br><span class="green-text">Global Future.</span></h2>
+                <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 40px;">Our senior consultants are ready to review your case. Expect a response within 15 minutes.</p>
+                
+                <div class="info-pill">
+                    <i data-lucide="map-pin"></i>
+                    <div>
+                        <strong style="display: block;">Headquarters</strong>
+                        <span style="opacity: 0.7;">Fazal Plaza, Dhulyan Chowk, Dinga, Gujrat</span>
+                    </div>
+                </div>
+
+                <div class="info-pill">
+                    <i data-lucide="phone-call"></i>
+                    <div>
+                        <strong style="display: block;">Direct Line</strong>
+                        <span style="opacity: 0.7;">+92 300 9878600</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="form-card">
+                <form id="mainForm" onsubmit="handleForm(event)">
+                    <div class="input-group"><input type="text" id="name" placeholder="Full Name" required></div>
+                    <div class="input-group"><input type="tel" id="phone" placeholder="WhatsApp Number (e.g. 0300...)" required></div>
+                    <div class="input-group">
+                        <select id="service" required>
+                            <option value="">Select Required Service</option>
+                            <option>Visa Application (USA/UK/CAN)</option>
+                            <option>Flight Booking</option>
+                            <option>Umrah Package Inquiry</option>
+                            <option>Urgent Appointment Slot</option>
+                            <option>Tax / Business Filing</option>
+                        </select>
+                    </div>
+                    <div class="input-group"><textarea id="message" rows="3" placeholder="Tell us about your travel history or destination..."></textarea></div>
+                    <button type="submit" class="btn" style="width: 100%; justify-content: center; padding: 18px;">TRANSMIT REQUEST</button>
+                    <p style="text-align: center; font-size: 0.75rem; color: #94A3B8; margin-top: 15px;">Encrypted connection to senior consultants only.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 80px 0 40px; text-align: center; border-top: 1px solid var(--soft-gray);">
+        <div class="container">
+            <div class="logo" style="justify-content: center; margin-bottom: 30px;">
+                <div class="logo-icon">J.A</div>
+                <div class="logo-text">J.A <span>INTERNATIONAL</span></div>
+            </div>
+            <div style="display: flex; gap: 20px; justify-content: center; margin-bottom: 30px; flex-wrap: wrap;">
+                <a href="about us.html" style="text-decoration:none; color: var(--text-muted); font-weight: 600;">About Us</a>
+                <a href="visa.html" style="text-decoration:none; color: var(--text-muted); font-weight: 600;">Destinations</a>
+                <a href="services.html" style="text-decoration:none; color: var(--text-muted); font-weight: 600;">why chose j.a</a>
+                <a href="group tour.html" style="text-decoration:none; color: var(--text-muted); font-weight: 600;">Group tours</a>
+            </div>
+            <p style="color: #94A3B8; font-size: 0.85rem;">© 2025 J.A INTERNATIONAL TRAVEL & TOURS | DESIGNED FOR EXCELLENCE</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923009878600" class="wa-giant">
+        <i data-lucide="message-square"></i>
+        <span>DIRECT CONSULTANT</span>
+    </a>
+
+    <!-- ============================================================
+         🎬 TURKEY STUDY VISA — 10 SECOND CINEMATIC EXPERIENCE
+         Lightweight: pure HTML + CSS + vanilla JS (no libraries)
+         ============================================================ -->
+    <div class="turkey-study-modal" id="turkey-study-modal" role="dialog" aria-modal="true"
+         aria-label="Turkey study visa experience" aria-hidden="true">
+
+        <div class="turkey-study-stage" id="turkey-study-stage">
+
+            <!-- Top bar -->
+            <div class="turkey-study-topbar">
+                <button type="button" class="turkey-study-skip" id="turkey-study-skip">Skip →</button>
+                <button type="button" class="turkey-study-close" id="turkey-study-close" aria-label="Close and continue on WhatsApp">×</button>
+            </div>
+
+            <!-- SCENE 1 · 0–1s -->
+            <section class="turkey-study-scene turkey-study-scene--intro is-active" data-scene="0" aria-hidden="true">
+                <div class="turkey-study-scene-inner">
+                    <span class="turkey-study-flag" aria-hidden="true">🇹🇷</span>
+                    <p class="turkey-study-scene-title">Your Turkey Journey<br>Starts Here</p>
+                </div>
+            </section>
+
+            <!-- SCENE 2 · 1–2.5s -->
+            <section class="turkey-study-scene turkey-study-scene--istanbul" data-scene="1" aria-hidden="true">
+                <svg class="turkey-study-silhouette" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <g fill="rgba(4,14,30,0.62)">
+                        <rect x="0" y="252" width="1440" height="68"/>
+                        <rect x="110" y="205" width="72" height="115"/>
+                        <rect x="205" y="232" width="92" height="88"/>
+                        <rect x="1178" y="215" width="80" height="105"/>
+                        <rect x="1282" y="246" width="112" height="74"/>
+                        <rect x="470" y="72" width="22" height="248"/>
+                        <polygon points="481,32 492,72 470,72"/>
+                        <rect x="948" y="72" width="22" height="248"/>
+                        <polygon points="959,32 970,72 948,72"/>
+                        <rect x="520" y="212" width="400" height="108"/>
+                        <rect x="580" y="172" width="280" height="148"/>
+                        <path d="M580 172 Q650 112 720 172 Z"/>
+                        <path d="M720 172 Q790 112 860 172 Z"/>
+                        <path d="M620 172 Q720 58 820 172 Z"/>
+                    </g>
+                </svg>
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Bosphorus</p>
+                    <p class="turkey-study-scene-sub">Istanbul</p>
+                </div>
+            </section>
+
+            <!-- SCENE 3 · 2.5–4s -->
+            <section class="turkey-study-scene turkey-study-scene--hagia" data-scene="2" aria-hidden="true">
+                <svg class="turkey-study-silhouette" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <g fill="rgba(30,10,50,0.55)">
+                        <rect x="0" y="262" width="1440" height="58"/>
+                        <rect x="150" y="222" width="70" height="98"/>
+                        <rect x="1220" y="232" width="86" height="88"/>
+                        <rect x="455" y="70" width="24" height="250"/>
+                        <polygon points="467,26 480,70 455,70"/>
+                        <rect x="961" y="70" width="24" height="250"/>
+                        <polygon points="973,26 986,70 961,70"/>
+                        <rect x="510" y="208" width="420" height="112"/>
+                        <rect x="575" y="168" width="290" height="152"/>
+                        <path d="M575 168 Q648 104 720 168 Z"/>
+                        <path d="M720 168 Q792 104 865 168 Z"/>
+                        <path d="M612 168 Q720 48 828 168 Z"/>
+                    </g>
+                </svg>
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Hagia Sophia</p>
+                    <p class="turkey-study-scene-sub">Istanbul Skyline</p>
+                </div>
+            </section>
+
+            <!-- SCENE 4 · 4–5.5s -->
+            <section class="turkey-study-scene turkey-study-scene--cappadocia" data-scene="3" aria-hidden="true">
+                <svg class="turkey-study-silhouette" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <g fill="rgba(255,255,255,0.13)">
+                        <ellipse cx="300" cy="96" rx="54" ry="60"/>
+                        <rect x="292" y="156" width="16" height="14" rx="3"/>
+                        <ellipse cx="1010" cy="66" rx="42" ry="47"/>
+                        <rect x="1003" y="113" width="14" height="12" rx="3"/>
+                        <ellipse cx="1200" cy="140" rx="34" ry="38"/>
+                        <rect x="1194" y="178" width="12" height="10" rx="3"/>
+                    </g>
+                    <g fill="rgba(40,10,40,0.5)">
+                        <path d="M0 320 L0 268 Q40 214 82 268 L82 320 Z"/>
+                        <path d="M180 320 L212 208 L244 320 Z"/>
+                        <path d="M300 320 L336 190 L372 320 Z"/>
+                        <path d="M470 320 L498 236 L526 320 Z"/>
+                        <path d="M900 320 L934 200 L968 320 Z"/>
+                        <path d="M1060 320 L1092 224 L1124 320 Z"/>
+                        <path d="M1240 320 L1276 196 L1312 320 Z"/>
+                        <rect x="0" y="300" width="1440" height="20"/>
+                    </g>
+                </svg>
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Cappadocia</p>
+                    <p class="turkey-study-scene-sub">Discover • Explore • Study</p>
+                </div>
+            </section>
+
+            <!-- SCENE 5 · 5.5–7s -->
+            <section class="turkey-study-scene turkey-study-scene--ankara" data-scene="4" aria-hidden="true">
+                <svg class="turkey-study-silhouette" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <g fill="rgba(6,12,28,0.62)">
+                        <rect x="0" y="268" width="1440" height="52"/>
+                        <rect x="120" y="200" width="90" height="120"/>
+                        <rect x="240" y="238" width="70" height="82"/>
+                        <rect x="420" y="182" width="104" height="138"/>
+                        <rect x="960" y="196" width="96" height="124"/>
+                        <rect x="1090" y="240" width="120" height="80"/>
+                        <rect x="1290" y="210" width="80" height="110"/>
+                        <rect x="704" y="128" width="34" height="192"/>
+                        <circle cx="721" cy="116" r="34"/>
+                        <polygon points="721,52 740,90 702,90"/>
+                    </g>
+                </svg>
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Ankara</p>
+                    <p class="turkey-study-scene-sub">Turkey's Capital</p>
+                </div>
+            </section>
+
+            <!-- SCENE 6 · 7–8.5s -->
+            <section class="turkey-study-scene turkey-study-scene--future" data-scene="5" aria-hidden="true">
+                <svg class="turkey-study-silhouette" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <g fill="rgba(4,32,28,0.5)">
+                        <rect x="0" y="276" width="1440" height="44"/>
+                        <rect x="520" y="200" width="400" height="76" rx="10"/>
+                        <rect x="560" y="164" width="320" height="40" rx="8"/>
+                    </g>
+                    <g fill="rgba(255,255,255,0.16)">
+                        <polygon points="720,118 892,176 720,234 548,176"/>
+                        <rect x="688" y="222" width="64" height="46" rx="8"/>
+                        <rect x="828" y="176" width="6" height="58" rx="3"/>
+                        <circle cx="831" cy="240" r="9"/>
+                    </g>
+                </svg>
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Build Your Future</p>
+                    <p class="turkey-study-scene-sub">Study in Turkey</p>
+                </div>
+            </section>
+
+            <!-- SCENE 7 · 8.5–10s + final CTA -->
+            <section class="turkey-study-scene turkey-study-scene--final" data-scene="6" aria-hidden="true">
+                <div class="turkey-study-scene-inner">
+                    <p class="turkey-study-scene-title">Ready to Study<br>in Turkey?</p>
+                    <p class="turkey-study-scene-sub">Connecting you to our team…</p>
+
+                    <div class="turkey-study-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+
+                    <div>
+                        <a class="turkey-study-wa-btn"
+                           id="turkey-study-wa-btn"
+                           href="https://wa.me/923009878600?text=Assalam-o-Alaikum!%20I%20am%20interested%20in%20Turkey%20Study%20Visa%20services.%20Please%20provide%20me%20with%20information%20about%20Turkish%20universities%2C%20admission%20requirements%2C%20required%20documents%2C%20visa%20process%2C%20fees%20and%20application%20procedure."
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                            </svg>
+                            Continue on WhatsApp
+                        </a>
+                        <p class="turkey-study-wa-note" id="turkey-study-wa-note">Opening WhatsApp automatically…</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress -->
+            <div class="turkey-study-progress" aria-hidden="true">
+                <span class="turkey-study-progress-bar" id="turkey-study-progress-bar"></span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // SCROLL NAVBAR EFFECT
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+
+        // MOBILE MENU
+        function toggleMenu() {
+            const links = document.getElementById('navLinks');
+            const icon = document.getElementById('menuIcon');
+            links.classList.toggle('active');
+            
+            if(links.classList.contains('active')) {
+                icon.innerHTML = '<i data-lucide="x"></i>';
+            } else {
+                icon.innerHTML = '<i data-lucide="menu"></i>';
+            }
+            lucide.createIcons();
+        }
+
+        // GSAP ANIMATIONS
+        gsap.registerPlugin(ScrollTrigger);
+        
+        gsap.from(".hero-content > *", { 
+            opacity: 0, 
+            y: 30, 
+            duration: 1, 
+            stagger: 0.2, 
+            ease: "power4.out" 
+        });
+
+        gsap.utils.toArray('.card').forEach(card => {
+            gsap.from(card, {
+                scrollTrigger: { trigger: card, start: "top 90%" },
+                opacity: 0, y: 40, duration: 1, ease: "power3.out"
+            });
+        });
+
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // WHATSAPP FORM HANDLER
+        function handleForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = document.getElementById('message').value;
+            
+            const waText = `*J.A INTERNATIONAL WEB INQUIRY*%0A--------------------------%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Service:* ${service}%0A*Details:* ${msg}%0A--------------------------%0A_Sent via Website Portal_`;
+            window.open(`https://wa.me/923009878600?text=${waText}`);
+        }
+    </script>
+
+    <!-- ============================================================
+         🇹🇷 TURKEY STUDY VISA — EXPERIENCE CONTROLLER
+         Isolated IIFE · no global pollution · no external libraries
+         ============================================================ -->
+    <script>
+    (function () {
+        'use strict';
+
+        /* ---------- CONFIG ---------- */
+        var WA_NUMBER  = '923009878600';
+        var WA_TEXT    = 'Assalam-o-Alaikum! I am interested in Turkey Study Visa services. ' +
+                         'Please provide me with information about Turkish universities, admission requirements, ' +
+                         'required documents, visa process, fees and application procedure.';
+        var WA_URL     = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(WA_TEXT);
+
+        /* Scene start offsets in ms — total runtime = 10 000 ms */
+        var SCENE_AT   = [0, 1000, 2500, 4000, 5500, 7000, 8500];
+        var TOTAL_MS   = 10000;
+
+        /* ---------- ELEMENTS ---------- */
+        var modal      = document.getElementById('turkey-study-modal');
+        var applyBtn   = document.getElementById('turkey-study-apply');
+        var closeBtn   = document.getElementById('turkey-study-close');
+        var skipBtn    = document.getElementById('turkey-study-skip');
+        var waBtn      = document.getElementById('turkey-study-wa-btn');
+        var waNote     = document.getElementById('turkey-study-wa-note');
+        var progressEl = document.getElementById('turkey-study-progress-bar');
+        var sceneEls   = modal ? modal.querySelectorAll('.turkey-study-scene') : [];
+
+        if (!modal || !applyBtn) return; // fail silently — page keeps working
+
+        /* ---------- STATE ---------- */
+        var timers      = [];
+        var autoTimer   = null;
+        var isOpen      = false;
+        var waOpened    = false;
+        var lastFocused = null;
+
+        /* ---------- HELPERS ---------- */
+        function clearTimers() {
+            for (var i = 0; i < timers.length; i++) { clearTimeout(timers[i]); }
+            timers = [];
+            if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; }
+        }
+
+        function showScene(index) {
+            for (var i = 0; i < sceneEls.length; i++) {
+                if (i === index) { sceneEls[i].classList.add('is-active'); }
+                else { sceneEls[i].classList.remove('is-active'); }
+            }
+        }
+
+        function restartProgress() {
+            if (!progressEl) return;
+            progressEl.style.animation = 'none';
+            void progressEl.offsetWidth; // force reflow
+            progressEl.style.animation = '';
+        }
+
+        function lockScroll(lock) {
+            document.documentElement.style.overflow = lock ? 'hidden' : '';
+            document.body.style.overflow = lock ? 'hidden' : '';
+        }
+
+        /* ---------- WHATSAPP ---------- */
+        function openTurkeyWhatsApp() {
+            if (waOpened) return;
+            waOpened = true;
+            var win = null;
+            try { win = window.open(WA_URL, '_blank'); } catch (err) { win = null; }
+            if (win) {
+                try { win.opener = null; } catch (err) {}
+                if (waNote) { waNote.textContent = 'WhatsApp opened in a new tab.'; }
+            } else {
+                if (waNote) {
+                    waNote.textContent = 'Automatic opening was blocked — tap “Continue on WhatsApp” above.';
+                }
+            }
+        }
+
+        /* ---------- TOUR ---------- */
+        function startTurkeyTour() {
+            clearTimers();
+            for (var i = 0; i < SCENE_AT.length; i++) {
+                (function (idx) {
+                    timers.push(setTimeout(function () { showScene(idx); }, SCENE_AT[idx]));
+                })(i);
+            }
+            autoTimer = setTimeout(function () {
+                autoTimer = null;
+                openTurkeyWhatsApp();
+            }, TOTAL_MS);
+        }
+
+        function openTurkeyExperience() {
+            if (isOpen) return;
+            isOpen = true;
+            waOpened = false;
+            lastFocused = document.activeElement;
+
+            if (waNote) { waNote.textContent = 'Opening WhatsApp automatically…'; }
+
+            modal.classList.add('is-open');
+            modal.setAttribute('aria-hidden', 'false');
+            lockScroll(true);
+
+            /* let the browser paint the opened state first (keeps CSS transitions smooth) */
+            setTimeout(function () {
+                if (!isOpen) return;
+                showScene(0);
+                restartProgress();
+                startTurkeyTour();
+                try { if (closeBtn && closeBtn.focus) closeBtn.focus(); } catch (err) {}
+            }, 40);
+        }
+
+        function closeTurkeyExperience(sendToWhatsApp) {
+            clearTimers();
+            if (!isOpen) { if (sendToWhatsApp) openTurkeyWhatsApp(); return; }
+            isOpen = false;
+
+            modal.classList.remove('is-open');
+            modal.setAttribute('aria-hidden', 'true');
+            lockScroll(false);
+
+            try { if (lastFocused && lastFocused.focus) lastFocused.focus(); } catch (err) {}
+
+            if (sendToWhatsApp) openTurkeyWhatsApp();
+        }
+
+        function skipTurkeyTour() { closeTurkeyExperience(true); }
+
+        /* ---------- EVENTS ---------- */
+        applyBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            openTurkeyExperience();
+        });
+
+        closeBtn.addEventListener('click', function () { closeTurkeyExperience(true); });
+        skipBtn.addEventListener('click', function () { skipTurkeyTour(); });
+
+        if (waBtn) {
+            waBtn.addEventListener('click', function () {
+                waOpened = true;
+                if (waNote) { waNote.textContent = 'WhatsApp opened in a new tab.'; }
+            });
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if (!isOpen) return;
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                closeTurkeyExperience(true);
+            }
+        });
+
+        /* Make sure the manual link always points at the correct number */
+        if (waBtn) { waBtn.setAttribute('href', WA_URL); }
+    })();
+    </script>
+</body>
+</html>
