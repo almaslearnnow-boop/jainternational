@@ -1,0 +1,27 @@
+# J.A International Travel & Tours
+
+> Travel agency in Dinga, Gujrat, Pakistan — visa consultancy, Umrah packages, flight booking, group tours, embassy appointments, file preparation and Turkey study visa guidance.
+
+- Office: Fazal Plaza, Dhulyan Chowk, Dinga, Gujrat, Punjab, Pakistan
+- WhatsApp / Phone: +92 300 9878600
+- Website: https://jainternationaltravel.vercel.app/
+
+## Pages
+- Home: https://jainternationaltravel.vercel.app/
+- Visas: https://jainternationaltravel.vercel.app/visa.html
+- Umrah: https://jainternationaltravel.vercel.app/umrah.html
+- Flights: https://jainternationaltravel.vercel.app/flights.html
+- Group Tours: https://jainternationaltravel.vercel.app/group%20tour.html
+- Appointments: https://jainternationaltravel.vercel.app/appointment%20booking.html
+- File Preparation: https://jainternationaltravel.vercel.app/file%20preparation.html
+- Services: https://jainternationaltravel.vercel.app/services.html
+- About Us: https://jainternationaltravel.vercel.app/about%20us.html
+
+## Services
+- Visa consultancy (visit, work, study)
+- Umrah packages
+- Flight booking (domestic & international)
+- International group tours
+- Embassy appointment booking
+- Visa file preparation & documentation
+- Turkey study visa (university admission + student visa guidance)

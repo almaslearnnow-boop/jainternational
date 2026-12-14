@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jainternationaltravel.com/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jainternationaltravel.vercel.app/sitemap.xml
