@@ -1,11 +1,10 @@
 User-agent: *
-Disallow: /wp-admin/
-Allow: /wp-admin/admin-ajax.php
+Allow: /
 
-# Disallow searching and private accounts
-Disallow: /search/
-Disallow: /account/
-Disallow: /login/
+User-agent: Googlebot
+Allow: /
 
-# Sitemaps help search engines find your tours faster
-Sitemap: https://jainternationaltravel.com/sitemap_index.xml
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jainternationaltravel.vercel.app/sitemap.xml
